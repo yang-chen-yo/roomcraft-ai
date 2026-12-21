@@ -19,6 +19,7 @@ MODULE_DIR = PROJECT_DIR.parent  # module_b/: third_party/, .venv-sf3d/, output/
 DEFAULT_SF3D_DIR = MODULE_DIR / "third_party" / "stable-fast-3d"
 DEFAULT_SF3D_PYTHON = MODULE_DIR / ".venv-sf3d" / "bin" / "python"
 CONVERTER = PROJECT_DIR / "convert_mesh_to_pointcloud.py"
+LAUNCHER = Path(__file__).resolve().parent / "run_sf3d.py"
 SUPPORTED_SUFFIXES = {".png", ".jpg", ".jpeg", ".webp"}
 
 
@@ -138,8 +139,10 @@ def main() -> None:
     try:
         with tempfile.TemporaryDirectory(prefix="sf3d_") as temporary:
             sf3d_output = Path(temporary) / "output"
+            # On a GPU the official run.py is started so that it needs less main memory.
+            launcher = [str(LAUNCHER)] if args.device == "cuda" and not args.sf3d_runner else []
             command = [
-                str(sf3d_python), str(runner), str(args.image.resolve()),
+                str(sf3d_python), *launcher, str(runner), str(args.image.resolve()),
                 "--output-dir", str(sf3d_output),
                 "--foreground-ratio", str(args.foreground_ratio),
                 "--texture-resolution", str(args.texture_resolution),

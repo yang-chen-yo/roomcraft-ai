@@ -1,0 +1,46 @@
+{
+ "results/system": {
+  "placed": 102,
+  "oob": 0,
+  "collision": 0,
+  "supported": {
+   "0.01": 90,
+   "0.02": 93,
+   "0.03": 96,
+   "0.05": 96
+  }
+ },
+ "results/unchecked": {
+  "placed": 138,
+  "oob": 71,
+  "collision": 131,
+  "supported": {
+   "0.01": 126,
+   "0.02": 126,
+   "0.03": 132,
+   "0.05": 138
+  }
+ },
+ "results2/system": {
+  "placed": 98,
+  "oob": 0,
+  "collision": 3,
+  "supported": {
+   "0.01": 92,
+   "0.02": 98,
+   "0.03": 98,
+   "0.05": 98
+  }
+ },
+ "results2/unchecked": {
+  "placed": 119,
+  "oob": 68,
+  "collision": 111,
+  "supported": {
+   "0.01": 113,
+   "0.02": 113,
+   "0.03": 116,
+   "0.05": 119
+  }
+ }
+}

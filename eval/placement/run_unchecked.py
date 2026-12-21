@@ -17,8 +17,10 @@ from exam import R  # noqa: E402
 from layout import load  # noqa: E402
 
 j = Judge(load())
-cache = app.DATA_DIR / "rooms/room_filled/cache"
+cache = app.DATA_DIR / "rooms" / os.environ.get("ROOM", "room_filled") / "cache"
 room = app.Room("room_filled", cache, R)
+if os.environ.get("EXAM") == "instructions5":  # the judge's own marks have other numbers: measure the recognised pieces
+    j = Judge({**load(), "objects": list(room.objects.values())})
 CHAT = os.environ.get("CHAT_SERVER_URL", "http://127.0.0.1:8091")
 NUMBER = {"type": "number", "minimum": -10, "maximum": 10}
 SCHEMA = {"type": "object", "required": ["x", "y", "bottom_z", "yaw"], "additionalProperties": False, "properties": {

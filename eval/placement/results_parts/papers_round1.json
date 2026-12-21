@@ -1,0 +1,90 @@
+{
+ "results/system": {
+  "placed": 34,
+  "oob": 0,
+  "collision": 0,
+  "supported": {
+   "0.01": 30,
+   "0.02": 31,
+   "0.03": 32,
+   "0.05": 32
+  }
+ },
+ "results/unchecked": {
+  "placed": 46,
+  "oob": 24,
+  "collision": 44,
+  "supported": {
+   "0.01": 42,
+   "0.02": 42,
+   "0.03": 44,
+   "0.05": 46
+  }
+ },
+ "results2/system": {
+  "placed": 33,
+  "oob": 0,
+  "collision": 1,
+  "supported": {
+   "0.01": 31,
+   "0.02": 33,
+   "0.03": 33,
+   "0.05": 33
+  }
+ },
+ "results2/unchecked": {
+  "placed": 40,
+  "oob": 23,
+  "collision": 37,
+  "supported": {
+   "0.01": 38,
+   "0.02": 38,
+   "0.03": 39,
+   "0.05": 40
+  }
+ },
+ "results3/system": {
+  "placed": 19,
+  "oob": 0,
+  "collision": 3,
+  "supported": {
+   "0.01": 15,
+   "0.02": 19,
+   "0.03": 19,
+   "0.05": 19
+  }
+ },
+ "results3/unchecked": {
+  "placed": 50,
+  "oob": 34,
+  "collision": 42,
+  "supported": {
+   "0.01": 44,
+   "0.02": 44,
+   "0.03": 45,
+   "0.05": 47
+  }
+ },
+ "results4/system": {
+  "placed": 50,
+  "oob": 0,
+  "collision": 3,
+  "supported": {
+   "0.01": 44,
+   "0.02": 48,
+   "0.03": 50,
+   "0.05": 50
+  }
+ },
+ "results4/unchecked": {
+  "placed": 90,
+  "oob": 45,
+  "collision": 79,
+  "supported": {
+   "0.01": 79,
+   "0.02": 79,
+   "0.03": 83,
+   "0.05": 85
+  }
+ }
+}

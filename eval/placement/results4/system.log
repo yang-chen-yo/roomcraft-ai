@@ -1,0 +1,103 @@
+run 1 placed 50 of 100
+run 2 placed 50 of 100
+run 3 placed 50 of 100
+放 可以把木頭衣櫃放在床旁邊嗎  0.9 next_to 2
+放 我想在椅子旁邊放電腦椅  0.5 next_to 4
+放 把單椅放在掛畫旁邊  0.4 next_to 1
+— 幫我把電腦椅擺到床頭櫃下面  0.1 no_verified_pose
+放 椅子下面放鯊魚  0.5 under 4
+放 把辦公椅放在床旁邊  0.5 next_to 2
+放 幫我把單椅擺到床旁邊  0.5 next_to 2
+— 可以把狗放在床頭櫃下面嗎  0.7 no_verified_pose
+放 我想在書桌旁邊放鯊魚  0.6 next_to 5
+— 白色的床放椅子底下好了  0.1 no_verified_pose
+— 可以把木床放在床旁邊嗎  0.9 no_verified_pose
+放 幫我把電腦椅擺到床上面  0.4 on 2
+放 幫我把白色衣櫃擺到書桌旁邊  0.6 next_to 5
+— 小狗放書櫃上面好了  0.4 no_verified_pose
+— 我想在小地毯上放狗  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+放 我想在窗戶旁邊放單椅  3.0 next_to window:0
+— 大地毯上面放單椅  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+— 可以把辦公椅放在書櫃上面嗎  0.2 no_verified_pose
+— 可以把木床放在窗簾旁邊嗎  0.6 no_verified_pose
+放 辦公椅放書桌旁邊好了  0.4 next_to 5
+放 可以把狗放在床上嗎  0.5 on 2
+放 窗戶旁邊放鯊魚  0.5 next_to window:0
+放 窗戶旁邊放辦公椅  0.5 next_to window:0
+— 小地毯上放木床  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+— 白色的床放床旁邊好了  0.8 no_verified_pose
+放 窗簾旁邊放小狗  0.8 next_to 8
+— 書桌下面放單椅  4.5 no_verified_pose
+— 把一桌四椅放在椅子上  0.1 no_verified_pose
+— 可以把白色床放在床頭櫃旁邊嗎  0.7 no_verified_pose
+— 幫我把鯊魚擺到小地毯上  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+— 把白色衣櫃放在床上面  0.7 no_verified_pose
+— 把白色衣櫃放在小地毯上  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+放 幫我把單椅擺到書桌上  0.5 on 5
+— 小狗放椅子下面好了  4.5 no_verified_pose
+放 把單椅放在牆旁邊  2.1 next_to wall:1
+— 我想在書桌底下放一桌四椅  0.1 no_verified_pose
+放 可以把小狗放在床頭櫃上面嗎  0.3 on 0
+放 把鯊魚放在椅子旁邊  0.7 next_to 4
+放 把小狗放在床頭櫃旁邊  0.5 next_to 0
+— 書櫃旁邊放白色衣櫃  2.1 no_verified_pose
+— 椅子旁邊放一桌四椅  0.8 no_verified_pose
+放 床頭櫃旁邊放電腦椅  0.5 next_to 0
+— 我想在大地毯上面放鯊魚  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+放 可以把電腦椅放在書櫃旁邊嗎  0.5 next_to 6
+放 把辦公椅放在掛畫旁邊  0.4 next_to 1
+放 我想在床旁邊放鯊魚  0.7 next_to 2
+— 幫我把一桌四椅擺到書桌旁邊  1.1 no_verified_pose
+放 鯊魚放床頭櫃旁邊好了  0.5 next_to 0
+— 把白色的床放在床頭櫃上  0.1 no_verified_pose
+放 我想在書櫃旁邊放木頭衣櫃  3.8 next_to 6
+— 我想在書櫃旁邊放一桌四椅  1.0 no_verified_pose
+放 幫我把單椅擺到床頭櫃旁邊  0.4 next_to 0
+— 把電腦椅放在床頭櫃上面  0.1 no_verified_pose
+放 床旁邊放狗  0.6 next_to 2
+— 可以把單椅放在小地毯上面嗎  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+放 窗簾旁邊放單椅  0.7 next_to 8
+— 我想在大地毯上面放小狗  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+— 我想在牆旁邊放白色床  5.5 no_verified_pose
+放 把小狗放在書桌底下  0.8 under 5
+— 把一桌四椅放在床頭櫃旁邊  0.8 no_verified_pose
+放 電腦椅放窗簾旁邊好了  0.6 next_to 8
+— 窗戶旁邊放木床  0.6 no_verified_pose
+放 鯊魚放窗簾旁邊好了  0.6 next_to 8
+— 把木床放在床頭櫃旁邊  0.7 no_verified_pose
+放 幫我把白衣櫃擺到床旁邊  0.7 next_to 2
+放 幫我把鯊魚擺到書桌上面  0.4 on 5
+放 鯊魚放床上面好了  0.6 on 2
+放 幫我把小狗擺到椅子旁邊  0.6 next_to 4
+放 我想在椅子旁邊放木頭衣櫃  1.1 next_to 4
+放 我想在椅子旁邊放單椅  0.5 next_to 4
+— 我想在椅子底下放白衣櫃  0.1 no_verified_pose
+— 單椅放床頭櫃下面好了  0.1 no_verified_pose
+— 床頭櫃下面放白色床  0.1 no_verified_pose
+— 可以把木床放在書桌下面嗎  0.1 no_verified_pose
+— 椅子上放單椅  0.3 no_verified_pose
+— 我想在床旁邊放一桌四椅  1.0 no_verified_pose
+— 白衣櫃放大地毯上面好了  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+— 白色的床放書桌旁邊好了  0.9 no_verified_pose
+放 把辦公椅放在書桌上面  0.7 on 5
+放 床頭櫃旁邊放白色衣櫃  0.6 next_to 0
+— 我想在床下面放辦公椅  1.4 no_verified_pose
+放 可以把電腦椅放在牆旁邊嗎  2.0 next_to wall:0
+放 幫我把木頭衣櫃擺到書桌旁邊  0.7 next_to 5
+— 可以把辦公椅放在大地毯上嗎  0.0 這裡有 2 個地毯，要放在哪一個的上面？
+— 幫我把木頭衣櫃擺到書櫃上  0.1 no_verified_pose
+— 幫我把木衣櫃擺到椅子上面  0.1 no_verified_pose
+— 幫我把白衣櫃擺到窗戶旁邊  1.1 no_verified_pose
+— 把白衣櫃放在書桌上面  0.1 no_verified_pose
+— 木頭衣櫃放書桌上面好了  0.2 no_verified_pose
+— 床頭櫃上面放白色衣櫃  0.1 no_verified_pose
+放 床上面放單椅  0.4 on 2
+放 床頭櫃上面放單椅  0.3 on 0
+— 可以把單椅放在書櫃上面嗎  0.2 no_verified_pose
+放 床上面放木頭衣櫃  2.1 on 2
+放 把木衣櫃放在掛畫旁邊  0.6 next_to 1
+放 幫我把狗擺到牆旁邊  2.6 next_to wall:4
+放 鯊魚放椅子上好了  0.3 on 4
+放 幫我把鯊魚擺到書桌底下  0.6 under 5
+放 可以把小狗放在書櫃旁邊嗎  0.6 next_to 6
+— 可以把木床放在床頭櫃上面嗎  0.1 no_verified_pose

@@ -1,6 +1,7 @@
 """The judge. Written apart from module_c's own checker and using none of its code or thresholds:
 it fills the furniture into 3 cm voxels and looks for scanned points inside, and it tests balance
 (centre over what is touched) rather than counting contact points."""
+import os
 from pathlib import Path
 
 import numpy as np
@@ -10,6 +11,8 @@ from scipy.spatial import ConvexHull, cKDTree
 from shapely import contains_xy
 from shapely.geometry import LineString, MultiPoint, Polygon
 from shapely.affinity import rotate, translate
+
+import office
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "module_c/service/data"
@@ -38,7 +41,7 @@ def box(o):
 class Judge:
     def __init__(self, layout):
         """layout: {'objects', 'walls': corners, 'windows': [(a, b)]} in scan metres."""
-        self.points = cloud(ROOT / "scene/room_filled/room_filled.ply")
+        self.points = cloud(ROOT / (office.SCAN if os.environ.get("EXAM") == "instructions5" else "scene/room_filled/room_filled.ply"))
         self.objects = layout["objects"]
         self.room = Polygon(layout["walls"])
         self.windows = [LineString(w) for w in layout["windows"]]
@@ -114,7 +117,7 @@ class Judge:
         touching = cells[z - held <= TOUCH]
         balanced = len(touching) >= 3 and MultiPoint(touching).convex_hull.buffer(.02).covers(hull.centroid)
         sunk = bool(np.median(floor) - z > TOUCH)
-        return {"collision": collision, "hit_voxels": hit, "in_solid": bool(inside), "through_wall": bool(wall),
+        return {"collision": collision, "balanced": bool(balanced), "hit_voxels": hit, "in_solid": bool(inside), "through_wall": bool(wall),
                 "floating": not balanced and not sunk, "sunk": sunk, "hull": hull, "z": z, "height": height}
 
     def top(self, o):

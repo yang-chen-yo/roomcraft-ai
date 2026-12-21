@@ -1,7 +1,8 @@
 """Experiment 2: which part of the geometry check does the work? The same search and the same model
 choosing, with parts switched off. Language plays no role: every task is given already understood.
-Nothing of Module C is changed; the parts are switched off in a subclass here. -> results_parts/"""
-import json, sys, time
+Nothing of Module C is changed; the parts are switched off in a subclass here. -> results_parts/
+EXAM=instructions4: the 100 random tasks of the fourth exam instead of the 65 -> results4/parts.json"""
+import json, os, sys, time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -16,9 +17,14 @@ from Integrate.placement import Placement, Scene, plan  # noqa: E402
 from Integrate.run_placement import parse  # noqa: E402
 from judge import Judge  # noqa: E402
 from layout import load  # noqa: E402
-from tasks import TASKS  # noqa: E402
 
-OUT = HERE / "results_parts"
+if os.environ.get("EXAM") == "instructions4":
+    from instructions4 import EXAM
+    DOABLE = json.loads((HERE / "results4/feasible.json").read_text())
+    TASKS, OUT = {(i[0], rel, ref[0]): bool(DOABLE[text]) for text, i, rel, ref in EXAM}, HERE / "results4"
+else:
+    from tasks import TASKS  # noqa: E402
+    OUT = HERE / "results_parts"
 PARTS = ("walls", "boxes", "points", "support")
 
 
@@ -56,6 +62,9 @@ def refs_of(room, name):
     height = room.world["scene_height"]
     if name in ("wall", "window"):
         return {"wall": targets.walls, "window": targets.windows}[name](room.meta, height)
+    if name in ("carpet_small", "carpet_big"):  # the fourth exam says which, by size
+        carpets = sorted((o for o in room.objects.values() if o["category"] == "carpet"), key=lambda o: o["size"][0])
+        return [carpets[0 if name == "carpet_small" else 1]]
     return [o for o in room.objects.values() if o["category"] == name]
 
 

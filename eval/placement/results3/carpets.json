@@ -1,0 +1,524 @@
+[
+ {
+  "text": "把狗放在地毯上",
+  "pick": 0,
+  "carpet": 3,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   true,
+   true,
+   true
+  ],
+  "usable": [
+   true,
+   true,
+   true
+  ],
+  "collision": [
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "text": "鯊魚躺在地毯上好了",
+  "pick": 0,
+  "carpet": 3,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   true,
+   true,
+   true
+  ],
+  "usable": [
+   true,
+   true,
+   true
+  ],
+  "collision": [
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "text": "把單椅放在地毯上",
+  "pick": 0,
+  "carpet": 3,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "地毯上面擺一張辦公椅",
+  "pick": 0,
+  "carpet": 3,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "把一桌四椅放在地毯上",
+  "pick": 0,
+  "carpet": 3,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "地毯上放一張白色床",
+  "pick": 0,
+  "carpet": 3,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": false,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "把木床放在地毯上面",
+  "pick": 0,
+  "carpet": 3,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": false,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "把白色衣櫃放在地毯上",
+  "pick": 0,
+  "carpet": 3,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "木衣櫃幫我擺到地毯上",
+  "pick": 0,
+  "carpet": 3,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "把狗放在地毯上",
+  "pick": 1,
+  "carpet": 7,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "鯊魚躺在地毯上好了",
+  "pick": 1,
+  "carpet": 7,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "把單椅放在地毯上",
+  "pick": 1,
+  "carpet": 7,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "地毯上面擺一張辦公椅",
+  "pick": 1,
+  "carpet": 7,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "把一桌四椅放在地毯上",
+  "pick": 1,
+  "carpet": 7,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": false,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "地毯上放一張白色床",
+  "pick": 1,
+  "carpet": 7,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": false,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "把木床放在地毯上面",
+  "pick": 1,
+  "carpet": 7,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": false,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "把白色衣櫃放在地毯上",
+  "pick": 1,
+  "carpet": 7,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "木衣櫃幫我擺到地毯上",
+  "pick": 1,
+  "carpet": 7,
+  "asked": [
+   "這裡有 2 個地毯，要放在哪一個的上面？",
+   [
+    "靠近書桌的地毯",
+    "靠近書櫃的地毯",
+    "都可以"
+   ]
+  ],
+  "fits": true,
+  "placed": [
+   false,
+   false,
+   false
+  ],
+  "usable": [
+   false,
+   false,
+   false
+  ],
+  "collision": [
+   null,
+   null,
+   null
+  ]
+ }
+]

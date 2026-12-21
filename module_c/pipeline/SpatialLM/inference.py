@@ -2,23 +2,40 @@ import os
 import glob
 import argparse
 
+import open3d as o3d
 import torch
 import numpy as np
 from tqdm import tqdm
 from threading import Thread
 from transformers import AutoTokenizer, AutoModelForCausalLM
-from transformers import TextIteratorStreamer, set_seed
+from transformers import StoppingCriteria, TextIteratorStreamer, set_seed
 
 from spatiallm import Layout
 # Register the official model classes with Transformers only for inference.
 from spatiallm.model import spatiallm_llama, spatiallm_qwen
 from spatiallm.pcd import load_o3d_pcd, get_points_and_colors, cleanup_pcd, Compose
+from repeats import ASK, MARGIN, MAX_REPEATS, SAME_PLACE, TILE, count_repeats, supported, tiles, unique
 
 DETECT_TYPE_PROMPT = {
     "all": "Detect walls, doors, windows, boxes.",
     "arch": "Detect walls, doors, windows.",
     "object": "Detect boxes.",
 }
+
+
+class StopWhenStuck(StoppingCriteria):
+    """Ends the output once it keeps saying the same boxes (see repeats.py)."""
+
+    def __init__(self, tokenizer, prompt_length, same):
+        self.tokenizer, self.start, self.same = tokenizer, prompt_length, same
+        self.stuck, self.steps = False, 0
+
+    def __call__(self, input_ids, scores, **kwargs):
+        self.steps += 1
+        if self.steps % 64 == 0:  # a box is about 35 tokens
+            text = self.tokenizer.decode(input_ids[0, self.start:], skip_special_tokens=True)
+            self.stuck = self.stuck or count_repeats(text, self.same) >= MAX_REPEATS
+        return self.stuck
 
 
 def preprocess_point_cloud(points, colors, grid_size, num_bins):
@@ -97,6 +114,8 @@ def generate_layout(
         tokenizer, timeout=20.0, skip_prompt=True, skip_special_tokens=True
     )
 
+    num_bins = model.config.point_config["num_bins"]
+    stop = StopWhenStuck(tokenizer, input_ids.shape[1], SAME_PLACE / Layout.get_grid_size(num_bins))
     generate_kwargs = dict(
         {"input_ids": input_ids, "point_clouds": point_cloud},
         streamer=streamer,
@@ -107,6 +126,7 @@ def generate_layout(
         top_p=top_p,
         top_k=top_k,
         num_beams=num_beams,
+        stopping_criteria=[stop],
     )
     t = Thread(target=model.generate, kwargs=generate_kwargs)
     t.start()
@@ -120,8 +140,34 @@ def generate_layout(
 
     layout_str = "".join(generate_texts)
     layout = Layout(layout_str)
-    layout.undiscretize_and_unnormalize(num_bins=model.config.point_config["num_bins"])
-    return layout
+    layout.undiscretize_and_unnormalize(num_bins=num_bins)
+    t.join()
+    return layout, stop.stuck or stop.steps >= max_new_tokens
+
+
+def scanned_cloud(path, voxel_size):
+    """The points the camera saw, without those Module A filled in."""
+    cloud = o3d.t.io.read_point_cloud(path)
+    if "inferred" in cloud.point:
+        cloud = cloud.select_by_mask(cloud.point["inferred"].flatten() == 0)
+    return get_points_and_colors(cleanup_pcd(cloud.to_legacy(), voxel_size=voxel_size))
+
+
+def ask_in_parts(path, generate, grid_size, num_bins):
+    """Desks and chairs of a room the model got stuck in: part by part, one class at a time."""
+    points, colors = scanned_cloud(path, grid_size)
+    found = []
+    for size in TILE:
+        for low, high in tiles(points.min(axis=0), points.max(axis=0), size):
+            part = ((points[:, :2] >= low - MARGIN) & (points[:, :2] <= high + MARGIN)).all(axis=1)
+            if part.sum() < 3000:
+                continue
+            cloud = preprocess_point_cloud(points[part], colors[part], grid_size, num_bins)
+            for name in ASK:
+                layout, _ = generate(cloud, detect_type="object", categories=[name])
+                layout.translate(points[part].min(axis=0))
+                found += [b for b in layout.bboxes if low[0] <= b.position_x < high[0] and low[1] <= b.position_y < high[1]]
+    return supported(found, points)
 
 
 if __name__ == "__main__":
@@ -307,20 +353,33 @@ if __name__ == "__main__":
         input_pcd = preprocess_point_cloud(points, colors, grid_size, num_bins)
 
         # generate the layout
-        layout = generate_layout(
-            model,
-            input_pcd,
-            tokenizer,
-            args.code_template_file,
-            top_k=args.top_k,
-            top_p=args.top_p,
-            temperature=args.temperature,
-            num_beams=args.num_beams,
-            seed=args.seed,
-            detect_type=args.detect_type,
-            categories=args.category,
-        )
+        def generate(cloud, detect_type=args.detect_type, categories=args.category):
+            return generate_layout(
+                model,
+                cloud,
+                tokenizer,
+                args.code_template_file,
+                top_k=args.top_k,
+                top_p=args.top_p,
+                temperature=args.temperature,
+                num_beams=args.num_beams,
+                seed=args.seed,
+                detect_type=detect_type,
+                categories=categories,
+            )
+
+        layout, stuck = generate(input_pcd)
         layout.translate(min_extent)
+        said = len(layout.bboxes)
+        layout.bboxes = unique(layout.bboxes)
+        if stuck:
+            print(f"Stuck: {said} boxes, {len(layout.bboxes)} different. Asking part by part.")
+            parts = ask_in_parts(point_cloud_file, generate, grid_size, num_bins)
+            asked = {b.class_name for b in parts}
+            scan = scanned_cloud(point_cloud_file, grid_size)[0]
+            layout.bboxes = [b for b in supported(layout.bboxes, scan) if b.class_name not in asked] + parts
+        for i, box in enumerate(layout.bboxes):
+            box.id = i
         pred_language_string = layout.to_language_string()
 
         # check if the output path is a file or directory

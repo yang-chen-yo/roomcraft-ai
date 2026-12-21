@@ -5,11 +5,12 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { categoryName, CLAIMS, decide, fromReading, targetNames } from "../../web-ui/src/lib/dialog.ts";
 
 const API = process.env.API ?? "http://127.0.0.1:8110";
+const ROOM = process.env.ROOM ?? "room_filled";
 const EXAM = process.env.EXAM ?? "instructions";
-const OUT = process.env.OUT ?? (EXAM === "instructions" ? "results/system.json" : "results2/system.json");
+const OUT = process.env.OUT ?? `${EXAM.replace("instructions", "results")}/system.json`;
 const here = new URL(".", import.meta.url).pathname;
 const exam = JSON.parse(execFileSync("python3", ["-c", `import json;from ${EXAM} import EXAM;print(json.dumps(EXAM))`], { cwd: here }));
-const got = await (await fetch(`${API}/rooms/room_filled`)).json();
+const got = await (await fetch(`${API}/rooms/${ROOM}`)).json();
 const room = got.room ?? got;
 const size = Object.fromEntries((await (await fetch(`${API}/assets`)).json()).map((a) => [a.name, a.size.map((v) => Math.round(v * 100))]));
 const ITEMS = [["02", "table_set", "一桌四椅"], ["06", "white_bed", "白色床"], ["07", "white_wardrobe", "白色衣櫃"], ["01", "single_chair", "單椅"],
@@ -31,12 +32,18 @@ async function place(text) {
   const t0 = performance.now();
   let out = decide(text, null, ctx), model = false;
   if (out.type === "chat") { model = true; out = await read(text); }
-  const done = (o) => ({ text, model, seconds: (performance.now() - t0) / 1000, ...o });
+  // PICK=0 or 1: when it asks back with choices, answer with that one (default: one sentence only)
+  let asked;
+  if (process.env.PICK && out.type === "say" && out.pending?.choices?.length) {
+    asked = [out.text, out.pending.choices.map((c) => c.label)];
+    out = decide(out.pending.choices[Number(process.env.PICK)].fill, out.pending, ctx);
+  }
+  const done = (o) => ({ text, model, seconds: (performance.now() - t0) / 1000, ...(asked && { asked }), ...o });
   if (out.type !== "run") return done({ answer: null, why: out.text ?? out.type });
   const item = ITEMS.find((i) => i.id === out.task.itemIds[0]);
   const { targets, relation } = out.task.place;
   const action = { asset: item.asset, relation, targets };
-  let job = await (await fetch(`${API}/rooms/room_filled/placements`, { method: "POST", headers: { "content-type": "application/json" },
+  let job = await (await fetch(`${API}/rooms/${ROOM}/placements`, { method: "POST", headers: { "content-type": "application/json" },
     body: JSON.stringify({ instruction: `把${item.name}放到${out.task.place.text}`, existing: [], assets: [], action, suggest: false }) })).json();
   while (["queued", "running"].includes(job.status)) {
     await new Promise((r) => setTimeout(r, 50));

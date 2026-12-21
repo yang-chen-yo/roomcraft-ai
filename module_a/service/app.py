@@ -17,15 +17,16 @@ forgets them and empties the folders it wrote), there is no list of jobs, and a 
 128-bit value, so only the browser that sent the video can reach the result.
 
 Resources: jobs run one at a time in a background thread. VGGT (~5 GB of GPU memory) is loaded
-for the first job and kept while jobs keep coming; after MODULE_A_IDLE_SECONDS without one it is
-released, leaving the GPU to Module B and C. A job that runs out of GPU memory is retried once
+for a job and kept while more are queued; once none is, it is released (after
+MODULE_A_IDLE_SECONDS, default 0), leaving the GPU to Module B and C: the other services only
+unload the chat model when they take the GPU lock, so a resident VGGT would starve them. A job that runs out of GPU memory is retried once
 with fewer frames. Uploads are streamed to disk. The GPU steps (VGGT, fusion) take the lock shared
 with the other services on this machine (gpu_lock.py); the CPU steps in between don't hold it.
 
 Environment:
     MODULE_A_DATA_DIR        uploads, work folders and results (default: service/data)
     MODULE_A_FRAMES          frames given to VGGT (default: 60)
-    MODULE_A_IDLE_SECONDS    release VGGT after this long without a job (default: 300)
+    MODULE_A_IDLE_SECONDS    release VGGT after this long without a job (default: 0, at once)
     MODULE_A_RESULT_MINUTES  delete a result not fetched and deleted by then (default: 30)
     MODULE_A_MAX_UPLOAD_MB   largest video accepted (default: 1024)
     GPU_LOCK_FILE            lock shared by the services using this GPU (default: in the temp folder)
@@ -61,7 +62,7 @@ sys.path.insert(0, str(MODULE_DIR / "pipeline"))
 
 DATA_DIR = Path(os.environ.get("MODULE_A_DATA_DIR", SERVICE_DIR / "data")).resolve()
 FRAMES = int(os.environ.get("MODULE_A_FRAMES", "60"))
-IDLE_SECONDS = float(os.environ.get("MODULE_A_IDLE_SECONDS", "300"))
+IDLE_SECONDS = float(os.environ.get("MODULE_A_IDLE_SECONDS", "0"))
 RESULT_SECONDS = float(os.environ.get("MODULE_A_RESULT_MINUTES", "30")) * 60
 MAX_UPLOAD_BYTES = int(os.environ.get("MODULE_A_MAX_UPLOAD_MB", "1024")) * 1024 * 1024
 TOKEN = os.environ.get("MODULE_A_TOKEN") or None
@@ -155,7 +156,7 @@ class Vggt:
 
     def release_if_idle(self) -> None:
         with self._lock:
-            idle = time.time() - self._last_used > IDLE_SECONDS
+            idle = time.time() - self._last_used >= IDLE_SECONDS
             if self._model is None or not idle or _queue.unfinished_tasks:
                 return
             from room_recon import run_vggt
@@ -263,6 +264,7 @@ def _worker() -> None:
                 _build(job_id)
         finally:
             _queue.task_done()
+        VGGT.release_if_idle()  # reloading takes about 3 s; holding it starves SF3D
 
 
 def _expire() -> None:

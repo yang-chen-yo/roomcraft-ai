@@ -20,8 +20,10 @@ def build_manifest(case, cache, scene, session):
     dest.mkdir()
     room = cache / '01_spatiallm/room_original.ply'
     reference = CASE / 'points/room_filled.ply'
-    if file_hash(room) == file_hash(reference):
-        room_mesh = CASE / 'meshes/room.ply'
+    # The example room and its meshes aren't in git: without them, every mesh is built here.
+    case_mesh = CASE / 'meshes/room.ply'
+    if case_mesh.is_file() and reference.is_file() and file_hash(room) == file_hash(reference):
+        room_mesh = case_mesh
     else:
         room_mesh = session / 'scan_cutaway_mesh.ply'
         if not room_mesh.is_file():
@@ -30,8 +32,8 @@ def build_manifest(case, cache, scene, session):
     assets = []
     for number, ((xyz, rgb), hint) in enumerate(zip(scene.inserted, scene.mesh_hints), 1):
         name = hint.get('builtin') if isinstance(hint, dict) else None
-        if name in {'dog', 'shark', 'single_chair'}:
-            mesh = CASE / 'meshes' / f'{name}.ply'
+        mesh = CASE / 'meshes' / f'{name}.ply'
+        if name in {'dog', 'shark', 'single_chair'} and mesh.is_file():
             assets.append({'name': f'{name}_{number}', 'mesh': str(mesh), 'pose': hint['pose']})
         else:
             points = dest / f'asset_{number}_world.ply'

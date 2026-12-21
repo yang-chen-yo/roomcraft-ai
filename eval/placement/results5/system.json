@@ -1,0 +1,4379 @@
+[
+ [
+  {
+   "text": "白色的床放牆旁邊好了",
+   "model": false,
+   "seconds": 2.765218428,
+   "action": {
+    "asset": "white_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     2.1114114522933987,
+     0.7340863513946533,
+     -0.008789587998762727,
+     270
+    ]
+   }
+  },
+  {
+   "text": "牆旁邊放電腦椅",
+   "model": false,
+   "seconds": 1.7145641820000002,
+   "action": {
+    "asset": "office_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     0.9217336070537565,
+     0.026287781000137345,
+     -0.020762227112427367,
+     0
+    ]
+   }
+  },
+  {
+   "text": "白色的床放書桌上面好了",
+   "model": false,
+   "seconds": 0.26283341999999993,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把木床放在牆旁邊",
+   "model": false,
+   "seconds": 2.4651642839999997,
+   "action": {
+    "asset": "wood_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     10.012045300006877,
+     0.7710409927368164,
+     0.012666081637144111,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在椅子旁邊放辦公椅",
+   "model": false,
+   "seconds": 0.6749463780000006,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     2.484847824684751,
+     6.70202317444027,
+     -0.015209250501939109,
+     0
+    ]
+   }
+  },
+  {
+   "text": "可以把鯊魚放在牆旁邊嗎",
+   "model": false,
+   "seconds": 3.873064212000001,
+   "action": {
+    "asset": "shark",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     0.6641746928209196,
+     -0.14097726993532833,
+     -0.020721387515761663,
+     0
+    ]
+   }
+  },
+  {
+   "text": "書桌旁邊放木頭衣櫃",
+   "model": false,
+   "seconds": 1.4656875059999983,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     2.816957388708033,
+     6.353694864278935,
+     -0.0037566435585176805,
+     180
+    ]
+   }
+  },
+  {
+   "text": "狗放椅子旁邊好了",
+   "model": false,
+   "seconds": 0.725430531,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     2.3665102871620953,
+     6.838685636917613,
+     -0.015436790741019779,
+     180
+    ]
+   }
+  },
+  {
+   "text": "鯊魚放書桌上好了",
+   "model": false,
+   "seconds": 0.5679851550000004,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.806957398244776,
+     6.578694873815678,
+     0.7408754620125545,
+     270
+    ]
+   }
+  },
+  {
+   "text": "書桌下面放木床",
+   "model": false,
+   "seconds": 0.26709811000000083,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "白色床放書桌旁邊好了",
+   "model": false,
+   "seconds": 2.1371779389999994,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "我想在書桌旁邊放一桌四椅",
+   "model": false,
+   "seconds": 2.2487107270000015,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "單椅放書桌下面好了",
+   "model": false,
+   "seconds": 2.420697097,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "書桌旁邊放單椅",
+   "model": false,
+   "seconds": 0.6730252610000025,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     2.9616952914277945,
+     6.328432766998697,
+     -0.015189959310668966,
+     180
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌上放電腦椅",
+   "model": false,
+   "seconds": 0.9851025279999994,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     3.6519573982447757,
+     7.023694873815677,
+     0.8281361913681031,
+     225
+    ]
+   }
+  },
+  {
+   "text": "白色衣櫃放牆旁邊好了",
+   "model": false,
+   "seconds": 1.8639045569999981,
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     1.1264114594459553,
+     -0.07591363787651051,
+     -0.010864538699388526,
+     180
+    ]
+   }
+  },
+  {
+   "text": "單椅放椅子旁邊好了",
+   "model": false,
+   "seconds": 0.6212636420000017,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     2.214585730980792,
+     6.261761080736311,
+     -0.014242359719889797,
+     270
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌下面放白色的床",
+   "model": false,
+   "seconds": 0.24755308900000092,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把狗放在書桌底下",
+   "model": false,
+   "seconds": 5.400262780999998,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.516957398244776,
+     6.4386948738156775,
+     -0.016288577756582656,
+     135
+    ]
+   }
+  },
+  {
+   "text": "可以把一桌四椅放在牆旁邊嗎",
+   "model": false,
+   "seconds": 4.056826156000003,
+   "action": {
+    "asset": "table_set",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     1.6485617446899432,
+     0.8033641958236696,
+     -0.01747693527489902,
+     0
+    ]
+   }
+  },
+  {
+   "text": "椅子旁邊放木頭衣櫃",
+   "model": false,
+   "seconds": 1.4643212649999986,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     2.494847828261031,
+     6.6270231780165485,
+     -0.004282698821043596,
+     180
+    ]
+   }
+  },
+  {
+   "text": "幫我把辦公椅擺到書桌底下",
+   "model": false,
+   "seconds": 1.7503148849999999,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把白衣櫃擺到書桌底下",
+   "model": false,
+   "seconds": 0.7762080189999979,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "白色衣櫃放椅子旁邊好了",
+   "model": false,
+   "seconds": 0.8840460029999958,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     2.649847864023818,
+     6.1870232137793355,
+     0.0006684690597467124,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在牆旁邊放單椅",
+   "model": false,
+   "seconds": 1.455043722000002,
+   "action": {
+    "asset": "single_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     0.8533900723032566,
+     -0.016439233476198856,
+     -0.022902505522313155,
+     90
+    ]
+   }
+  },
+  {
+   "text": "把木頭衣櫃放在牆旁邊",
+   "model": false,
+   "seconds": 3.2381745200000003,
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     1.0853084218502065,
+     0.013580696582794205,
+     -0.014574341214029118,
+     0
+    ]
+   }
+  },
+  {
+   "text": "把白色衣櫃放在書桌上",
+   "model": false,
+   "seconds": 0.3750664990000005,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把一桌四椅擺到書桌底下",
+   "model": false,
+   "seconds": 0.25902366400000026,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "我想在書桌上放一桌四椅",
+   "model": false,
+   "seconds": 0.26503363399999946,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把小狗放在書桌旁邊",
+   "model": false,
+   "seconds": 0.7243006290000048,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     2.858619847609097,
+     6.565357323179999,
+     -0.015941191554971867,
+     90
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌旁邊放木床",
+   "model": false,
+   "seconds": 2.267616617,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     5.321957441160119,
+     4.948694916731022,
+     0.022178133577108405,
+     0
+    ]
+   }
+  },
+  {
+   "text": "可以把白色床放在椅子旁邊嗎",
+   "model": false,
+   "seconds": 1.7644200090000013,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把單椅擺到書桌上面",
+   "model": false,
+   "seconds": 0.6200025310000056,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.636957398244776,
+     6.833694873815678,
+     0.8216937118641114,
+     0
+    ]
+   }
+  },
+  {
+   "text": "把一桌四椅放在椅子旁邊",
+   "model": false,
+   "seconds": 1.8322831379999989,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "小狗放牆旁邊好了",
+   "model": false,
+   "seconds": 2.2760980500000003,
+   "action": {
+    "asset": "dog",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     -0.9609868160066652,
+     -0.06361530223118439,
+     -0.014417616642182385,
+     270
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌底下放木頭衣櫃",
+   "model": false,
+   "seconds": 1.5994106100000063,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把白色衣櫃擺到書桌旁邊",
+   "model": false,
+   "seconds": 0.8776574690000052,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     2.7169574244708197,
+     6.338694900041721,
+     0.0005453850084450318,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌底下放鯊魚",
+   "model": false,
+   "seconds": 1.0321873309999938,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.466957398244776,
+     6.493694873815678,
+     -0.00215462979445899,
+     180
+    ]
+   }
+  },
+  {
+   "text": "幫我把小狗擺到書桌上面",
+   "model": false,
+   "seconds": 0.4658716970000023,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.636957398244776,
+     6.918694873815678,
+     0.8244262751511124,
+     0
+    ]
+   }
+  },
+  {
+   "text": "把鯊魚放在書桌旁邊",
+   "model": false,
+   "seconds": 1.033605180999999,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.056957398244776,
+     6.168694873815678,
+     -0.014941124362530173,
+     270
+    ]
+   }
+  },
+  {
+   "text": "我想在椅子旁邊放木床",
+   "model": false,
+   "seconds": 1.5206151070000051,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把鯊魚放在椅子旁邊",
+   "model": false,
+   "seconds": 0.9790938330000063,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     2.224847837797773,
+     6.442023187553292,
+     -0.01618073664324801,
+     0
+    ]
+   }
+  },
+  {
+   "text": "書桌上放木衣櫃",
+   "model": false,
+   "seconds": 0.6787698349999991,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把辦公椅放在書桌旁邊",
+   "model": false,
+   "seconds": 0.67113076,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     2.891957385131754,
+     5.833694860702656,
+     -0.014624003830831511,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌上放木床",
+   "model": false,
+   "seconds": 0.27373852199999965,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  }
+ ],
+ [
+  {
+   "text": "白色的床放牆旁邊好了",
+   "model": false,
+   "seconds": 2.7304144760000053,
+   "action": {
+    "asset": "white_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     2.1114114522933987,
+     0.7340863513946533,
+     -0.008789587998762727,
+     270
+    ]
+   }
+  },
+  {
+   "text": "牆旁邊放電腦椅",
+   "model": false,
+   "seconds": 1.710281787,
+   "action": {
+    "asset": "office_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     0.9217336070537565,
+     0.026287781000137345,
+     -0.020762227112427367,
+     0
+    ]
+   }
+  },
+  {
+   "text": "白色的床放書桌上面好了",
+   "model": false,
+   "seconds": 0.26469800899999973,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把木床放在牆旁邊",
+   "model": false,
+   "seconds": 2.463328217000002,
+   "action": {
+    "asset": "wood_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     10.012045300006877,
+     0.7710409927368164,
+     0.012666081637144111,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在椅子旁邊放辦公椅",
+   "model": false,
+   "seconds": 0.6711801140000025,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     2.484847824684751,
+     6.70202317444027,
+     -0.015209250501939109,
+     0
+    ]
+   }
+  },
+  {
+   "text": "可以把鯊魚放在牆旁邊嗎",
+   "model": false,
+   "seconds": 3.8142279259999925,
+   "action": {
+    "asset": "shark",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     0.6641746928209196,
+     -0.14097726993532833,
+     -0.020721387515761663,
+     0
+    ]
+   }
+  },
+  {
+   "text": "書桌旁邊放木頭衣櫃",
+   "model": false,
+   "seconds": 1.4030760630000005,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     2.816957388708033,
+     6.353694864278935,
+     -0.0037566435585176805,
+     180
+    ]
+   }
+  },
+  {
+   "text": "狗放椅子旁邊好了",
+   "model": false,
+   "seconds": 0.7245564339999983,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     2.3665102871620953,
+     6.838685636917613,
+     -0.015436790741019779,
+     180
+    ]
+   }
+  },
+  {
+   "text": "鯊魚放書桌上好了",
+   "model": false,
+   "seconds": 0.5686336100000045,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.806957398244776,
+     6.578694873815678,
+     0.7408754620125545,
+     270
+    ]
+   }
+  },
+  {
+   "text": "書桌下面放木床",
+   "model": false,
+   "seconds": 0.2696162299999996,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "白色床放書桌旁邊好了",
+   "model": false,
+   "seconds": 2.1426673630000006,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "我想在書桌旁邊放一桌四椅",
+   "model": false,
+   "seconds": 2.2469658449999987,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "單椅放書桌下面好了",
+   "model": false,
+   "seconds": 2.4108943810000056,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "書桌旁邊放單椅",
+   "model": false,
+   "seconds": 0.6205764900000067,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     2.9616952914277945,
+     6.328432766998697,
+     -0.015189959310668966,
+     180
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌上放電腦椅",
+   "model": false,
+   "seconds": 0.9309142730000022,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     3.6519573982447757,
+     7.023694873815677,
+     0.8281361913681031,
+     225
+    ]
+   }
+  },
+  {
+   "text": "白色衣櫃放牆旁邊好了",
+   "model": false,
+   "seconds": 1.9169198190000025,
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     1.1264114594459553,
+     -0.07591363787651051,
+     -0.010864538699388526,
+     180
+    ]
+   }
+  },
+  {
+   "text": "單椅放椅子旁邊好了",
+   "model": false,
+   "seconds": 0.569480503999992,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     2.214585730980792,
+     6.261761080736311,
+     -0.014242359719889797,
+     270
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌下面放白色的床",
+   "model": false,
+   "seconds": 0.2514368119999999,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把狗放在書桌底下",
+   "model": false,
+   "seconds": 5.3867867019999975,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.516957398244776,
+     6.4386948738156775,
+     -0.016288577756582656,
+     135
+    ]
+   }
+  },
+  {
+   "text": "可以把一桌四椅放在牆旁邊嗎",
+   "model": false,
+   "seconds": 4.095166551999995,
+   "action": {
+    "asset": "table_set",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     1.6485617446899432,
+     0.8033641958236696,
+     -0.01747693527489902,
+     0
+    ]
+   }
+  },
+  {
+   "text": "椅子旁邊放木頭衣櫃",
+   "model": false,
+   "seconds": 1.4764162859999923,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     2.494847828261031,
+     6.6270231780165485,
+     -0.004282698821043596,
+     180
+    ]
+   }
+  },
+  {
+   "text": "幫我把辦公椅擺到書桌底下",
+   "model": false,
+   "seconds": 1.749050298000002,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把白衣櫃擺到書桌底下",
+   "model": false,
+   "seconds": 0.7735200520000072,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "白色衣櫃放椅子旁邊好了",
+   "model": false,
+   "seconds": 0.8868643870000087,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     2.649847864023818,
+     6.1870232137793355,
+     0.0006684690597467124,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在牆旁邊放單椅",
+   "model": false,
+   "seconds": 1.4970935060000048,
+   "action": {
+    "asset": "single_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     0.8533900723032566,
+     -0.016439233476198856,
+     -0.022902505522313155,
+     90
+    ]
+   }
+  },
+  {
+   "text": "把木頭衣櫃放在牆旁邊",
+   "model": false,
+   "seconds": 3.1980460620000084,
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     1.0853084218502065,
+     0.013580696582794205,
+     -0.014574341214029118,
+     0
+    ]
+   }
+  },
+  {
+   "text": "把白色衣櫃放在書桌上",
+   "model": false,
+   "seconds": 0.3637431279999873,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把一桌四椅擺到書桌底下",
+   "model": false,
+   "seconds": 0.2622303009999887,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "我想在書桌上放一桌四椅",
+   "model": false,
+   "seconds": 0.2727352519999986,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把小狗放在書桌旁邊",
+   "model": false,
+   "seconds": 0.7252645740000008,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     2.858619847609097,
+     6.565357323179999,
+     -0.015941191554971867,
+     90
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌旁邊放木床",
+   "model": false,
+   "seconds": 2.262579058999996,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     5.321957441160119,
+     4.948694916731022,
+     0.022178133577108405,
+     0
+    ]
+   }
+  },
+  {
+   "text": "可以把白色床放在椅子旁邊嗎",
+   "model": false,
+   "seconds": 1.7661618290000043,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把單椅擺到書桌上面",
+   "model": false,
+   "seconds": 0.6197067200000019,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.636957398244776,
+     6.833694873815678,
+     0.8216937118641114,
+     0
+    ]
+   }
+  },
+  {
+   "text": "把一桌四椅放在椅子旁邊",
+   "model": false,
+   "seconds": 1.8744240889999928,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "小狗放牆旁邊好了",
+   "model": false,
+   "seconds": 2.2743252730000094,
+   "action": {
+    "asset": "dog",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     -0.9609868160066652,
+     -0.06361530223118439,
+     -0.014417616642182385,
+     270
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌底下放木頭衣櫃",
+   "model": false,
+   "seconds": 1.5965911040000065,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把白色衣櫃擺到書桌旁邊",
+   "model": false,
+   "seconds": 0.8778927370000019,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     2.7169574244708197,
+     6.338694900041721,
+     0.0005453850084450318,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌底下放鯊魚",
+   "model": false,
+   "seconds": 1.0285613359999988,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.466957398244776,
+     6.493694873815678,
+     -0.00215462979445899,
+     180
+    ]
+   }
+  },
+  {
+   "text": "幫我把小狗擺到書桌上面",
+   "model": false,
+   "seconds": 0.46337498100000085,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.636957398244776,
+     6.918694873815678,
+     0.8244262751511124,
+     0
+    ]
+   }
+  },
+  {
+   "text": "把鯊魚放在書桌旁邊",
+   "model": false,
+   "seconds": 1.0337002689999937,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.056957398244776,
+     6.168694873815678,
+     -0.014941124362530173,
+     270
+    ]
+   }
+  },
+  {
+   "text": "我想在椅子旁邊放木床",
+   "model": false,
+   "seconds": 1.5204483150000014,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把鯊魚放在椅子旁邊",
+   "model": false,
+   "seconds": 0.9787552089999954,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     2.224847837797773,
+     6.442023187553292,
+     -0.01618073664324801,
+     0
+    ]
+   }
+  },
+  {
+   "text": "書桌上放木衣櫃",
+   "model": false,
+   "seconds": 0.6711080999999977,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把辦公椅放在書桌旁邊",
+   "model": false,
+   "seconds": 0.6706616170000053,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     2.891957385131754,
+     5.833694860702656,
+     -0.014624003830831511,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌上放木床",
+   "model": false,
+   "seconds": 0.27685008099999686,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  }
+ ],
+ [
+  {
+   "text": "白色的床放牆旁邊好了",
+   "model": false,
+   "seconds": 2.8020383650000005,
+   "action": {
+    "asset": "white_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     2.1114114522933987,
+     0.7340863513946533,
+     -0.008789587998762727,
+     270
+    ]
+   }
+  },
+  {
+   "text": "牆旁邊放電腦椅",
+   "model": false,
+   "seconds": 1.7062587540000096,
+   "action": {
+    "asset": "office_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     0.9217336070537565,
+     0.026287781000137345,
+     -0.020762227112427367,
+     0
+    ]
+   }
+  },
+  {
+   "text": "白色的床放書桌上面好了",
+   "model": false,
+   "seconds": 0.262468469000014,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把木床放在牆旁邊",
+   "model": false,
+   "seconds": 2.47451738200002,
+   "action": {
+    "asset": "wood_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     10.012045300006877,
+     0.7710409927368164,
+     0.012666081637144111,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在椅子旁邊放辦公椅",
+   "model": false,
+   "seconds": 0.6701309069999843,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     2.484847824684751,
+     6.70202317444027,
+     -0.015209250501939109,
+     0
+    ]
+   }
+  },
+  {
+   "text": "可以把鯊魚放在牆旁邊嗎",
+   "model": false,
+   "seconds": 3.8147852899999997,
+   "action": {
+    "asset": "shark",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     0.6641746928209196,
+     -0.14097726993532833,
+     -0.020721387515761663,
+     0
+    ]
+   }
+  },
+  {
+   "text": "書桌旁邊放木頭衣櫃",
+   "model": false,
+   "seconds": 1.4031323550000088,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     2.816957388708033,
+     6.353694864278935,
+     -0.0037566435585176805,
+     180
+    ]
+   }
+  },
+  {
+   "text": "狗放椅子旁邊好了",
+   "model": false,
+   "seconds": 0.7219440649999888,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     2.3665102871620953,
+     6.838685636917613,
+     -0.015436790741019779,
+     180
+    ]
+   }
+  },
+  {
+   "text": "鯊魚放書桌上好了",
+   "model": false,
+   "seconds": 0.5674491960000014,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.806957398244776,
+     6.578694873815678,
+     0.7408754620125545,
+     270
+    ]
+   }
+  },
+  {
+   "text": "書桌下面放木床",
+   "model": false,
+   "seconds": 0.2679681259999925,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "白色床放書桌旁邊好了",
+   "model": false,
+   "seconds": 2.1380755630000206,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "我想在書桌旁邊放一桌四椅",
+   "model": false,
+   "seconds": 2.241414273000002,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "單椅放書桌下面好了",
+   "model": false,
+   "seconds": 2.4147668819999963,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "書桌旁邊放單椅",
+   "model": false,
+   "seconds": 0.6202839559999993,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     2.9616952914277945,
+     6.328432766998697,
+     -0.015189959310668966,
+     180
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌上放電腦椅",
+   "model": false,
+   "seconds": 0.9290564290000184,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     3.6519573982447757,
+     7.023694873815677,
+     0.8281361913681031,
+     225
+    ]
+   }
+  },
+  {
+   "text": "白色衣櫃放牆旁邊好了",
+   "model": false,
+   "seconds": 1.9116711570000042,
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     1.1264114594459553,
+     -0.07591363787651051,
+     -0.010864538699388526,
+     180
+    ]
+   }
+  },
+  {
+   "text": "單椅放椅子旁邊好了",
+   "model": false,
+   "seconds": 0.5698073960000184,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     2.214585730980792,
+     6.261761080736311,
+     -0.014242359719889797,
+     270
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌下面放白色的床",
+   "model": false,
+   "seconds": 0.25195063700000175,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把狗放在書桌底下",
+   "model": false,
+   "seconds": 5.335695351000002,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.516957398244776,
+     6.4386948738156775,
+     -0.016288577756582656,
+     135
+    ]
+   }
+  },
+  {
+   "text": "可以把一桌四椅放在牆旁邊嗎",
+   "model": false,
+   "seconds": 4.0576766540000095,
+   "action": {
+    "asset": "table_set",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     1.6485617446899432,
+     0.8033641958236696,
+     -0.01747693527489902,
+     0
+    ]
+   }
+  },
+  {
+   "text": "椅子旁邊放木頭衣櫃",
+   "model": false,
+   "seconds": 1.474437816999998,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     2.494847828261031,
+     6.6270231780165485,
+     -0.004282698821043596,
+     180
+    ]
+   }
+  },
+  {
+   "text": "幫我把辦公椅擺到書桌底下",
+   "model": false,
+   "seconds": 1.7524064200000138,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把白衣櫃擺到書桌底下",
+   "model": false,
+   "seconds": 0.7747231440000177,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "白色衣櫃放椅子旁邊好了",
+   "model": false,
+   "seconds": 0.8875879949999799,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     2.649847864023818,
+     6.1870232137793355,
+     0.0006684690597467124,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在牆旁邊放單椅",
+   "model": false,
+   "seconds": 1.502399368000013,
+   "action": {
+    "asset": "single_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     0.8533900723032566,
+     -0.016439233476198856,
+     -0.022902505522313155,
+     90
+    ]
+   }
+  },
+  {
+   "text": "把木頭衣櫃放在牆旁邊",
+   "model": false,
+   "seconds": 3.240758132999996,
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     1.0853084218502065,
+     0.013580696582794205,
+     -0.014574341214029118,
+     0
+    ]
+   }
+  },
+  {
+   "text": "把白色衣櫃放在書桌上",
+   "model": false,
+   "seconds": 0.3620091340000217,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把一桌四椅擺到書桌底下",
+   "model": false,
+   "seconds": 0.2636632040000113,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "我想在書桌上放一桌四椅",
+   "model": false,
+   "seconds": 0.27292902800001323,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把小狗放在書桌旁邊",
+   "model": false,
+   "seconds": 0.7225736289999913,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     2.858619847609097,
+     6.565357323179999,
+     -0.015941191554971867,
+     90
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌旁邊放木床",
+   "model": false,
+   "seconds": 2.2630461829999984,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     5.321957441160119,
+     4.948694916731022,
+     0.022178133577108405,
+     0
+    ]
+   }
+  },
+  {
+   "text": "可以把白色床放在椅子旁邊嗎",
+   "model": false,
+   "seconds": 1.8164018890000007,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把單椅擺到書桌上面",
+   "model": false,
+   "seconds": 0.6182613309999869,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "single_chair",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.636957398244776,
+     6.833694873815678,
+     0.8216937118641114,
+     0
+    ]
+   }
+  },
+  {
+   "text": "把一桌四椅放在椅子旁邊",
+   "model": false,
+   "seconds": 1.824486617000017,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "table_set",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "小狗放牆旁邊好了",
+   "model": false,
+   "seconds": 2.2805428309999987,
+   "action": {
+    "asset": "dog",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "wall",
+      "id": 0
+     },
+     {
+      "kind": "wall",
+      "id": 1
+     },
+     {
+      "kind": "wall",
+      "id": 2
+     },
+     {
+      "kind": "wall",
+      "id": 3
+     }
+    ]
+   },
+   "target": "wall:0",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     -0.9609868160066652,
+     -0.06361530223118439,
+     -0.014417616642182385,
+     270
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌底下放木頭衣櫃",
+   "model": false,
+   "seconds": 1.5963598089999869,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "幫我把白色衣櫃擺到書桌旁邊",
+   "model": false,
+   "seconds": 0.8796417599999986,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "white_wardrobe",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     2.7169574244708197,
+     6.338694900041721,
+     0.0005453850084450318,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌底下放鯊魚",
+   "model": false,
+   "seconds": 1.02483611199999,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的底下？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "under",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.466957398244776,
+     6.493694873815678,
+     -0.00215462979445899,
+     180
+    ]
+   }
+  },
+  {
+   "text": "幫我把小狗擺到書桌上面",
+   "model": false,
+   "seconds": 0.4634248019999941,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "dog",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.636957398244776,
+     6.918694873815678,
+     0.8244262751511124,
+     0
+    ]
+   }
+  },
+  {
+   "text": "把鯊魚放在書桌旁邊",
+   "model": false,
+   "seconds": 1.0305152950000191,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.056957398244776,
+     6.168694873815678,
+     -0.014941124362530173,
+     270
+    ]
+   }
+  },
+  {
+   "text": "我想在椅子旁邊放木床",
+   "model": false,
+   "seconds": 1.514787392999977,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把鯊魚放在椅子旁邊",
+   "model": false,
+   "seconds": 0.9787944000000134,
+   "asked": [
+    "這裡有 12 個椅子，要放在哪一個的旁邊？",
+    [
+     "椅子 #0",
+     "椅子 #1",
+     "椅子 #2",
+     "椅子 #3",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "shark",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 0
+     }
+    ]
+   },
+   "target": 0,
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     2.224847837797773,
+     6.442023187553292,
+     -0.01618073664324801,
+     0
+    ]
+   }
+  },
+  {
+   "text": "書桌上放木衣櫃",
+   "model": false,
+   "seconds": 0.6777453249999962,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_wardrobe",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  },
+  {
+   "text": "把辦公椅放在書桌旁邊",
+   "model": false,
+   "seconds": 0.6716835180000053,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的旁邊？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "office_chair",
+    "relation": "next_to",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "target": 6,
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     2.891957385131754,
+     5.833694860702656,
+     -0.014624003830831511,
+     0
+    ]
+   }
+  },
+  {
+   "text": "我想在書桌上放木床",
+   "model": false,
+   "seconds": 0.2778693809999968,
+   "asked": [
+    "這裡有 5 個書桌，要放在哪一個的上面？",
+    [
+     "書桌 #6",
+     "書桌 #7",
+     "書桌 #14",
+     "書桌 #15",
+     "都可以"
+    ]
+   ],
+   "action": {
+    "asset": "wood_bed",
+    "relation": "on",
+    "targets": [
+     {
+      "kind": "object",
+      "id": 6
+     }
+    ]
+   },
+   "answer": null,
+   "why": "no_verified_pose"
+  }
+ ]
+]

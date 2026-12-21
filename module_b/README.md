@@ -20,6 +20,7 @@ module_b/
 │   ├── parametric_furniture_templates.py  桌、椅、書櫃、抽屜櫃等通用模板
 │   ├── build_parametric_{bed,wardrobe,shelf}.py  床、衣櫃、層架模板
 │   ├── image_to_pointcloud.py          SF3D：照片 → GLB → PLY
+│   ├── run_sf3d.py                     啟動官方 run.py，模型直接載入 GPU
 │   ├── multi_object_image_to_pointcloud.py  YOLO11 分割 + 逐件 SF3D
 │   ├── convert_mesh_to_pointcloud.py   依三角形面積取樣、尺寸校正、寫 PLY
 │   ├── prepare_rgba_input.py           清理透明背景 PNG
@@ -44,6 +45,8 @@ bash module_b/setup/setup_sf3d_mac.sh        # macOS（需 brew install libomp�
 ```
 
 第一次 SF3D 會下載 SF3D 權重（3.8 GB）、DINOv2（1.1 GB）、CLIP（0.6 GB）與 rembg 去背模型（176 MB）。
+
+SF3D 與多物件在 CUDA 上執行前會取得與 Module A、C 共用的鎖（`service/gpu_lock.py`），並請聊天模型先讓出顯示記憶體；`pipeline/run_sf3d.py` 讓模型直接建在 GPU 上，避免 16 GB 主記憶體的電腦不足。記憶體仍不足時，系統只會先停掉該件工作。
 裝置為 `mps` 時（官方列為實驗性）服務會設定 `PYTORCH_ENABLE_MPS_FALLBACK=1`；M4 上單件推論約 30 秒、記憶體峰值約 13 GB。
 
 ## API（服務預設 :8100，web-ui 經 `/api/module-b/*` 轉發）

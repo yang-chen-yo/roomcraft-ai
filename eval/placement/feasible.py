@@ -60,7 +60,7 @@ if __name__ == "__main__":
                        "dog inside the bed": (-2.3, .8, f, 0), "dog in the wall": (.37, 1.5, f, 0), "dog outside": (2, 1, f, 0)}.items():
         r = j.judge("dog", pose); print(what, {k: r[k] for k in ("collision", "hit_voxels", "floating", "sunk")})
     out = {}
-    with Pool(4) as pool:
+    with Pool(max(4, __import__("os").cpu_count() - 4)) as pool:
         found = pool.starmap(spots, [(j, item) for item in EXAM], chunksize=1)
     for item, spot in zip(EXAM, found):
         out[item[0]] = spot

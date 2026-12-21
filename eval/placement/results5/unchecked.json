@@ -1,0 +1,1763 @@
+[
+ [
+  {
+   "text": "白色的床放牆旁邊好了",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     1.185,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "牆旁邊放電腦椅",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     1.48,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色的床放書桌上面好了",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把木床放在牆旁邊",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     2.0,
+     -0.45,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在椅子旁邊放辦公椅",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     2.15,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "可以把鯊魚放在牆旁邊嗎",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     1.18,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌旁邊放木頭衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     4.62,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "狗放椅子旁邊好了",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     2.15,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "鯊魚放書桌上好了",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌下面放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色床放書桌旁邊好了",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     4.66,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌旁邊放一桌四椅",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     4.5,
+     6.5,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "單椅放書桌下面好了",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌旁邊放單椅",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.84,
+     6.65,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌上放電腦椅",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色衣櫃放牆旁邊好了",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     1.5,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "單椅放椅子旁邊好了",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     2.15,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌下面放白色的床",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把狗放在書桌底下",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "可以把一桌四椅放在牆旁邊嗎",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     1.68,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "椅子旁邊放木頭衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     2.32,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把辦公椅擺到書桌底下",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把白衣櫃擺到書桌底下",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色衣櫃放椅子旁邊好了",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     1.98,
+     7.31,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在牆旁邊放單椅",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     12.43,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把木頭衣櫃放在牆旁邊",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     1.5,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把白色衣櫃放在書桌上",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把一桌四椅擺到書桌底下",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌上放一桌四椅",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把小狗放在書桌旁邊",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.73,
+     7.98,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌旁邊放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     4.5,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "可以把白色床放在椅子旁邊嗎",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     0.62,
+     7.08,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把單椅擺到書桌上面",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把一桌四椅放在椅子旁邊",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     1.63,
+     7.31,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "小狗放牆旁邊好了",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     1.18,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌底下放木頭衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把白色衣櫃擺到書桌旁邊",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     4.27,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌底下放鯊魚",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把小狗擺到書桌上面",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把鯊魚放在書桌旁邊",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     2.54,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在椅子旁邊放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     2.37,
+     7.0,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把鯊魚放在椅子旁邊",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     2.1,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌上放木衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把辦公椅放在書桌旁邊",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     4.8,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌上放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  }
+ ],
+ [
+  {
+   "text": "白色的床放牆旁邊好了",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     1.18,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "牆旁邊放電腦椅",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     1.55,
+     -0.45,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色的床放書桌上面好了",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把木床放在牆旁邊",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     1.18,
+     -0.45,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在椅子旁邊放辦公椅",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     2.03,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "可以把鯊魚放在牆旁邊嗎",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     -1.0,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌旁邊放木頭衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     4.62,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "狗放椅子旁邊好了",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     1.98,
+     7.31,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "鯊魚放書桌上好了",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌下面放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色床放書桌旁邊好了",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     4.5,
+     6.7,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌旁邊放一桌四椅",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     4.62,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "單椅放書桌下面好了",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌旁邊放單椅",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     4.12,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌上放電腦椅",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色衣櫃放牆旁邊好了",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     11.5,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "單椅放椅子旁邊好了",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     2.0,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌下面放白色的床",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把狗放在書桌底下",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "可以把一桌四椅放在牆旁邊嗎",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     1.68,
+     -0.45,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "椅子旁邊放木頭衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     2.05,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把辦公椅擺到書桌底下",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把白衣櫃擺到書桌底下",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色衣櫃放椅子旁邊好了",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     2.12,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在牆旁邊放單椅",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     12.75,
+     0.5,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把木頭衣櫃放在牆旁邊",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     1.2,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把白色衣櫃放在書桌上",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把一桌四椅擺到書桌底下",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌上放一桌四椅",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把小狗放在書桌旁邊",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     4.54,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌旁邊放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     4.63,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "可以把白色床放在椅子旁邊嗎",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     2.15,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把單椅擺到書桌上面",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把一桌四椅放在椅子旁邊",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     2.36,
+     7.0,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "小狗放牆旁邊好了",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     -0.5,
+     0.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌底下放木頭衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把白色衣櫃擺到書桌旁邊",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     4.45,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌底下放鯊魚",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把小狗擺到書桌上面",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把鯊魚放在書桌旁邊",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     4.6,
+     6.7,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在椅子旁邊放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     2.2,
+     7.0,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把鯊魚放在椅子旁邊",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     2.45,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌上放木衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把辦公椅放在書桌旁邊",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     4.45,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌上放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  }
+ ],
+ [
+  {
+   "text": "白色的床放牆旁邊好了",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     1.18,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "牆旁邊放電腦椅",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     1.0,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色的床放書桌上面好了",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把木床放在牆旁邊",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     1.24,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在椅子旁邊放辦公椅",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     2.15,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "可以把鯊魚放在牆旁邊嗎",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     1.18,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌旁邊放木頭衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     4.65,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "狗放椅子旁邊好了",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     2.15,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "鯊魚放書桌上好了",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌下面放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色床放書桌旁邊好了",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     4.65,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌旁邊放一桌四椅",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     4.6,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "單椅放書桌下面好了",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.725,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌旁邊放單椅",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.84,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌上放電腦椅",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     3.53,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色衣櫃放牆旁邊好了",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     1.19,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "單椅放椅子旁邊好了",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     2.0,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌下面放白色的床",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把狗放在書桌底下",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "可以把一桌四椅放在牆旁邊嗎",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     0.0,
+     1.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "椅子旁邊放木頭衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     2.05,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把辦公椅擺到書桌底下",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把白衣櫃擺到書桌底下",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "白色衣櫃放椅子旁邊好了",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     2.35,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在牆旁邊放單椅",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     1.18,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把木頭衣櫃放在牆旁邊",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     -0.8,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把白色衣櫃放在書桌上",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把一桌四椅擺到書桌底下",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌上放一桌四椅",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把小狗放在書桌旁邊",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     2.85,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌旁邊放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     4.85,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "可以把白色床放在椅子旁邊嗎",
+   "answer": {
+    "asset": "white_bed",
+    "pose": [
+     0.8,
+     7.0,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把單椅擺到書桌上面",
+   "answer": {
+    "asset": "single_chair",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把一桌四椅放在椅子旁邊",
+   "answer": {
+    "asset": "table_set",
+    "pose": [
+     2.1,
+     7.0,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "小狗放牆旁邊好了",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     1.63,
+     -0.45,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌底下放木頭衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把白色衣櫃擺到書桌旁邊",
+   "answer": {
+    "asset": "white_wardrobe",
+    "pose": [
+     2.51,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌底下放鯊魚",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     3.73,
+     6.69,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "幫我把小狗擺到書桌上面",
+   "answer": {
+    "asset": "dog",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把鯊魚放在書桌旁邊",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     4.25,
+     6.69,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在椅子旁邊放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     2.1,
+     7.0,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把鯊魚放在椅子旁邊",
+   "answer": {
+    "asset": "shark",
+    "pose": [
+     1.98,
+     7.0,
+     0.01,
+     90
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "書桌上放木衣櫃",
+   "answer": {
+    "asset": "wood_wardrobe",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "把辦公椅放在書桌旁邊",
+   "answer": {
+    "asset": "office_chair",
+    "pose": [
+     4.8,
+     6.6,
+     0.01,
+     0
+    ]
+   },
+   "why": null
+  },
+  {
+   "text": "我想在書桌上放木床",
+   "answer": {
+    "asset": "wood_bed",
+    "pose": [
+     3.73,
+     6.69,
+     0.81,
+     0
+    ]
+   },
+   "why": null
+  }
+ ]
+]

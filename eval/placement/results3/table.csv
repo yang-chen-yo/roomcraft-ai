@@ -1,0 +1,361 @@
+﻿condition,run,text,feasible,placed,right_item,right_place,collision,floating,sunk,usable,hit_voxels,in_solid,through_wall,seconds,why
+system,1,把一桌四椅放在牆邊,True,False,,,,,,,,,,6.417572961000001,no_verified_pose
+system,1,書櫃旁邊擺一組一桌四椅,True,False,,,,,,,,,,1.001623356,no_verified_pose
+system,1,把一桌四椅放在床頭櫃旁邊,True,False,,,,,,,,,,0.7535551869999999,no_verified_pose
+system,1,椅子旁邊想放一桌四椅,True,False,,,,,,,,,,0.8093412989999997,no_verified_pose
+system,1,把白色床放在床旁邊,False,False,,,,,,,,,,0.8185654519999989,no_verified_pose
+system,1,書桌旁邊幫我放一張白色的床,False,False,,,,,,,,,,0.8870269099999987,no_verified_pose
+system,1,把白色床放在書櫃旁邊,False,False,,,,,,,,,,0.8790472819999995,no_verified_pose
+system,1,床頭櫃旁邊擺白色床,False,False,,,,,,,,,,0.6540539479999988,no_verified_pose
+system,1,把白色床放在椅子旁邊,False,False,,,,,,,,,,0.6840271979999998,no_verified_pose
+system,1,窗邊放一張木床,False,False,,,,,,,,,,0.6159042539999992,no_verified_pose
+system,1,把木床放在書櫃旁邊,False,False,,,,,,,,,,0.8758770780000014,no_verified_pose
+system,1,我想把木床擺在床頭櫃旁邊,False,False,,,,,,,,,,0.6401269649999994,no_verified_pose
+system,1,把木床放在椅子旁邊,False,False,,,,,,,,,,0.7083325129999993,no_verified_pose
+system,1,椅子旁邊放個白色衣櫃,True,True,True,True,False,False,False,True,0,False,False,0.7772776840000006,
+system,1,把狗放在地毯上,True,False,,,,,,,,,,0.0004713919999994687,這裡有 2 個地毯，要放在哪一個的上面？
+system,1,鯊魚躺在地毯上好了,True,False,,,,,,,,,,0.00017959599999812782,這裡有 2 個地毯，要放在哪一個的上面？
+system,1,把單椅放在地毯上,True,False,,,,,,,,,,0.00048027799999908894,這裡有 2 個地毯，要放在哪一個的上面？
+system,1,地毯上面擺一張辦公椅,True,False,,,,,,,,,,0.00014989000000059606,這裡有 2 個地毯，要放在哪一個的上面？
+system,1,把一桌四椅放在地毯上,True,False,,,,,,,,,,0.00012260900000183027,這裡有 2 個地毯，要放在哪一個的上面？
+system,1,地毯上放一張白色床,False,False,,,,,,,,,,0.0003529000000016822,這裡有 2 個地毯，要放在哪一個的上面？
+system,1,把木床放在地毯上面,False,False,,,,,,,,,,8.599099999992177e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,1,把白色衣櫃放在地毯上,True,False,,,,,,,,,,0.00010234199999831617,這裡有 2 個地毯，要放在哪一個的上面？
+system,1,木衣櫃幫我擺到地毯上,True,False,,,,,,,,,,9.854400000040187e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,1,把狗放在窗簾旁邊,True,True,True,True,False,False,False,True,0,False,False,0.7754221450000005,
+system,1,窗簾旁邊放隻鯊魚,True,True,True,True,False,False,False,True,0,False,False,0.5676635879999994,
+system,1,把單椅放在窗簾旁邊,True,True,True,True,False,False,False,True,0,False,False,0.7218923410000024,
+system,1,我想在窗簾旁邊放辦公椅,True,True,True,True,False,False,False,True,0,False,False,0.5680567039999987,
+system,1,把一桌四椅放在窗簾旁邊,False,False,,,,,,,,,,0.7387165219999988,no_verified_pose
+system,1,把白色床放在窗簾旁邊,False,False,,,,,,,,,,0.6090508350000018,no_verified_pose
+system,1,窗簾旁邊擺一張木床,False,False,,,,,,,,,,0.6354551930000016,no_verified_pose
+system,1,把白色衣櫃放在窗簾旁邊,True,False,,,,,,,,,,1.0819935589999987,no_verified_pose
+system,1,窗簾旁邊加一個木衣櫃,True,True,True,True,False,False,False,True,0,False,False,0.5358801550000025,
+system,1,把狗放在掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.5676693699999996,
+system,1,掛畫旁邊放一隻鯊魚,True,True,True,True,False,False,False,True,0,False,False,0.467781758000001,
+system,1,把單椅放在掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.3617854359999983,
+system,1,掛畫旁邊來一張辦公椅,True,True,True,True,False,False,False,True,0,False,False,0.36287964099999953,
+system,1,把一桌四椅放在掛畫旁邊,True,False,,,,,,,,,,0.6742800710000011,no_verified_pose
+system,1,把白色床放在掛畫旁邊,False,False,,,,,,,,,,0.6235129100000013,no_verified_pose
+system,1,掛畫旁邊放木床,False,False,,,,,,,,,,0.5727764480000005,no_verified_pose
+system,1,把白色衣櫃放在掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.36394482199999767,
+system,1,木衣櫃放掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.5710498600000028,
+system,1,把狗放在書櫃上面,True,False,,,,,,,,,,0.3635697519999994,no_verified_pose
+system,1,書櫃上面放一隻鯊魚,True,True,True,True,False,False,False,True,0,False,False,1.0323657219999987,
+system,1,把狗放到床底下,False,False,,,,,,,,,,6.782327672999996,no_verified_pose
+system,1,鯊魚藏在床底下,False,False,,,,,,,,,,1.2810847040000009,哈哈，把鯊魚藏在床底下？這招太聰明了！不過床底下空間有限，鯊魚 50×26×36 公分，確定放得下嗎？
+system,1,把狗放到椅子底下,True,False,,,,,,,,,,4.209857416999999,no_verified_pose
+system,1,把鯊魚塞到椅子底下,True,True,True,True,False,False,False,True,0,False,False,1.2350225099999952,
+system,1,把狗放到床頭櫃底下,False,False,,,,,,,,,,0.7210613450000019,no_verified_pose
+system,1,床頭櫃底下放鯊魚,False,False,,,,,,,,,,0.4142808300000033,no_verified_pose
+system,1,把單椅放到床上,True,True,True,True,True,False,False,False,0,True,False,0.41261262100000023,
+system,1,把辦公椅放到床上面,True,True,True,True,True,False,False,False,0,True,False,0.41422974399999657,
+system,1,把單椅放在書桌上,True,True,True,True,False,False,False,True,0,False,False,0.4644765520000001,
+system,1,辦公椅擺到書桌上面,True,True,True,True,True,False,False,False,17,False,False,0.7203565589999998,
+system,1,把單椅放到床頭櫃上面,True,True,True,True,False,False,False,True,0,False,False,0.26221494799999345,
+system,1,把單椅放到書桌底下,True,False,,,,,,,,,,4.4205148820000035,no_verified_pose
+system,1,把辦公椅收到書桌底下,False,False,,,,,,,,,,2.114774869999994,no_verified_pose
+system,1,把一桌四椅放到床上,True,False,,,,,,,,,,0.1828551789999983,no_verified_pose
+system,1,把白色床放到書櫃上面,False,False,,,,,,,,,,0.11784698699999717,no_verified_pose
+system,1,把木床塞到書桌底下,False,False,,,,,,,,,,1.024544590999998,no_verified_pose
+system,1,把木衣櫃放到床底下,False,False,,,,,,,,,,3.1973231030000027,no_verified_pose
+system,2,把一桌四椅放在牆邊,True,False,,,,,,,,,,6.325300297000002,no_verified_pose
+system,2,書櫃旁邊擺一組一桌四椅,True,False,,,,,,,,,,1.0242879259999973,no_verified_pose
+system,2,把一桌四椅放在床頭櫃旁邊,True,False,,,,,,,,,,0.7347231489999977,no_verified_pose
+system,2,椅子旁邊想放一桌四椅,True,False,,,,,,,,,,0.7989474269999991,no_verified_pose
+system,2,把白色床放在床旁邊,False,False,,,,,,,,,,0.8152771330000105,no_verified_pose
+system,2,書桌旁邊幫我放一張白色的床,False,False,,,,,,,,,,0.8920241810000007,no_verified_pose
+system,2,把白色床放在書櫃旁邊,False,False,,,,,,,,,,0.8704314059999888,no_verified_pose
+system,2,床頭櫃旁邊擺白色床,False,False,,,,,,,,,,0.6268144620000093,no_verified_pose
+system,2,把白色床放在椅子旁邊,False,False,,,,,,,,,,0.6798482099999965,no_verified_pose
+system,2,窗邊放一張木床,False,False,,,,,,,,,,0.603439566999994,no_verified_pose
+system,2,把木床放在書櫃旁邊,False,False,,,,,,,,,,0.8747083620000049,no_verified_pose
+system,2,我想把木床擺在床頭櫃旁邊,False,False,,,,,,,,,,0.6164002750000073,no_verified_pose
+system,2,把木床放在椅子旁邊,False,False,,,,,,,,,,0.6807947399999975,no_verified_pose
+system,2,椅子旁邊放個白色衣櫃,True,True,True,True,False,False,False,True,0,False,False,0.7758386820000014,
+system,2,把狗放在地毯上,True,False,,,,,,,,,,0.00021847900000284426,這裡有 2 個地毯，要放在哪一個的上面？
+system,2,鯊魚躺在地毯上好了,True,False,,,,,,,,,,6.394999999611172e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,2,把單椅放在地毯上,True,False,,,,,,,,,,4.8611000005621466e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,2,地毯上面擺一張辦公椅,True,False,,,,,,,,,,5.322000000160188e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,2,把一桌四椅放在地毯上,True,False,,,,,,,,,,5.427199999394361e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,2,地毯上放一張白色床,False,False,,,,,,,,,,4.786899998725858e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,2,把木床放在地毯上面,False,False,,,,,,,,,,4.6035999999730844e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,2,把白色衣櫃放在地毯上,True,False,,,,,,,,,,0.00010789199999999255,這裡有 2 個地毯，要放在哪一個的上面？
+system,2,木衣櫃幫我擺到地毯上,True,False,,,,,,,,,,6.810699999914504e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,2,把狗放在窗簾旁邊,True,True,True,True,False,False,False,True,0,False,False,0.7728088679999928,
+system,2,窗簾旁邊放隻鯊魚,True,True,True,True,False,False,False,True,0,False,False,0.5688718780000054,
+system,2,把單椅放在窗簾旁邊,True,True,True,True,False,False,False,True,0,False,False,0.7214340809999994,
+system,2,我想在窗簾旁邊放辦公椅,True,True,True,True,False,False,False,True,0,False,False,0.5716755899999989,
+system,2,把一桌四椅放在窗簾旁邊,False,False,,,,,,,,,,0.757578938000006,no_verified_pose
+system,2,把白色床放在窗簾旁邊,False,False,,,,,,,,,,0.6084517079999933,no_verified_pose
+system,2,窗簾旁邊擺一張木床,False,False,,,,,,,,,,0.6661391349999903,no_verified_pose
+system,2,把白色衣櫃放在窗簾旁邊,True,False,,,,,,,,,,1.097842319999996,no_verified_pose
+system,2,窗簾旁邊加一個木衣櫃,True,True,True,True,False,False,False,True,0,False,False,0.5322193530000077,
+system,2,把狗放在掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.5669834200000041,
+system,2,掛畫旁邊放一隻鯊魚,True,True,True,True,False,False,False,True,0,False,False,0.4653316070000001,
+system,2,把單椅放在掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.36275928399999974,
+system,2,掛畫旁邊來一張辦公椅,True,True,True,True,False,False,False,True,0,False,False,0.36216464200000337,
+system,2,把一桌四椅放在掛畫旁邊,True,False,,,,,,,,,,0.6899983280000015,no_verified_pose
+system,2,把白色床放在掛畫旁邊,False,False,,,,,,,,,,0.684000194999986,no_verified_pose
+system,2,掛畫旁邊放木床,False,False,,,,,,,,,,0.5514992150000034,no_verified_pose
+system,2,把白色衣櫃放在掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.3620708679999952,
+system,2,木衣櫃放掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.6177924510000011,
+system,2,把狗放在書櫃上面,True,False,,,,,,,,,,0.3619141649999947,no_verified_pose
+system,2,書櫃上面放一隻鯊魚,True,True,True,True,False,False,False,True,0,False,False,1.028568414999987,
+system,2,把狗放到床底下,False,False,,,,,,,,,,6.771920043000006,no_verified_pose
+system,2,鯊魚藏在床底下,False,True,True,True,True,False,False,False,0,True,False,1.9385847799999902,
+system,2,把狗放到椅子底下,True,False,,,,,,,,,,4.206013290000002,no_verified_pose
+system,2,把鯊魚塞到椅子底下,True,True,True,True,False,False,False,True,0,False,False,1.217089003000001,
+system,2,把狗放到床頭櫃底下,False,False,,,,,,,,,,0.7203790149999986,no_verified_pose
+system,2,床頭櫃底下放鯊魚,False,False,,,,,,,,,,0.4137755739999993,no_verified_pose
+system,2,把單椅放到床上,True,True,True,True,True,False,False,False,0,True,False,0.41303188399999635,
+system,2,把辦公椅放到床上面,True,True,True,True,True,False,False,False,0,True,False,0.41363860900000143,
+system,2,把單椅放在書桌上,True,True,True,True,False,False,False,True,0,False,False,0.4639902529999963,
+system,2,辦公椅擺到書桌上面,True,True,True,True,True,False,False,False,17,False,False,0.7238173430000024,
+system,2,把單椅放到床頭櫃上面,True,True,True,True,False,False,False,True,0,False,False,0.2616517699999968,
+system,2,把單椅放到書桌底下,True,False,,,,,,,,,,4.406966047000009,no_verified_pose
+system,2,把辦公椅收到書桌底下,False,False,,,,,,,,,,2.2442735229999964,no_verified_pose
+system,2,把一桌四椅放到床上,True,False,,,,,,,,,,0.18173002900001303,no_verified_pose
+system,2,把白色床放到書櫃上面,False,False,,,,,,,,,,0.11756346799999301,no_verified_pose
+system,2,把木床塞到書桌底下,False,False,,,,,,,,,,1.4324371910000044,no_verified_pose
+system,2,把木衣櫃放到床底下,False,False,,,,,,,,,,3.140816418000002,no_verified_pose
+system,3,把一桌四椅放在牆邊,True,False,,,,,,,,,,6.30730752100001,no_verified_pose
+system,3,書櫃旁邊擺一組一桌四椅,True,False,,,,,,,,,,1.0192768290000094,no_verified_pose
+system,3,把一桌四椅放在床頭櫃旁邊,True,False,,,,,,,,,,0.7541841330000024,no_verified_pose
+system,3,椅子旁邊想放一桌四椅,True,False,,,,,,,,,,0.7632569759999897,no_verified_pose
+system,3,把白色床放在床旁邊,False,False,,,,,,,,,,0.81630268600001,no_verified_pose
+system,3,書桌旁邊幫我放一張白色的床,False,False,,,,,,,,,,0.8760344679999981,no_verified_pose
+system,3,把白色床放在書櫃旁邊,False,False,,,,,,,,,,0.8676741389999952,no_verified_pose
+system,3,床頭櫃旁邊擺白色床,False,False,,,,,,,,,,0.6481457919999957,no_verified_pose
+system,3,把白色床放在椅子旁邊,False,False,,,,,,,,,,0.6869959059999965,no_verified_pose
+system,3,窗邊放一張木床,False,False,,,,,,,,,,0.5891287670000019,no_verified_pose
+system,3,把木床放在書櫃旁邊,False,False,,,,,,,,,,0.8740988199999993,no_verified_pose
+system,3,我想把木床擺在床頭櫃旁邊,False,False,,,,,,,,,,0.6301068599999998,no_verified_pose
+system,3,把木床放在椅子旁邊,False,False,,,,,,,,,,0.698639062000002,no_verified_pose
+system,3,椅子旁邊放個白色衣櫃,True,True,True,True,False,False,False,True,0,False,False,0.7734347229999985,
+system,3,把狗放在地毯上,True,False,,,,,,,,,,0.0002153929999913089,這裡有 2 個地毯，要放在哪一個的上面？
+system,3,鯊魚躺在地毯上好了,True,False,,,,,,,,,,6.415000000561122e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,3,把單椅放在地毯上,True,False,,,,,,,,,,7.125300000188872e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,3,地毯上面擺一張辦公椅,True,False,,,,,,,,,,5.4161000007297845e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,3,把一桌四椅放在地毯上,True,False,,,,,,,,,,4.7057999996468424e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,3,地毯上放一張白色床,False,False,,,,,,,,,,5.699699999240693e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,3,把木床放在地毯上面,False,False,,,,,,,,,,4.790999999386258e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,3,把白色衣櫃放在地毯上,True,False,,,,,,,,,,4.55249999940861e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,3,木衣櫃幫我擺到地毯上,True,False,,,,,,,,,,4.730800000834279e-05,這裡有 2 個地毯，要放在哪一個的上面？
+system,3,把狗放在窗簾旁邊,True,True,True,True,False,False,False,True,0,False,False,0.7704777949999989,
+system,3,窗簾旁邊放隻鯊魚,True,True,True,True,False,False,False,True,0,False,False,0.5678071899999922,
+system,3,把單椅放在窗簾旁邊,True,True,True,True,False,False,False,True,0,False,False,0.7219257640000142,
+system,3,我想在窗簾旁邊放辦公椅,True,True,True,True,False,False,False,True,0,False,False,0.5726079749999917,
+system,3,把一桌四椅放在窗簾旁邊,False,False,,,,,,,,,,0.773023795999994,no_verified_pose
+system,3,把白色床放在窗簾旁邊,False,False,,,,,,,,,,0.6239823529999994,no_verified_pose
+system,3,窗簾旁邊擺一張木床,False,False,,,,,,,,,,0.663185577999975,no_verified_pose
+system,3,把白色衣櫃放在窗簾旁邊,True,False,,,,,,,,,,1.0912875379999751,no_verified_pose
+system,3,窗簾旁邊加一個木衣櫃,True,True,True,True,False,False,False,True,0,False,False,0.5298867930000124,
+system,3,把狗放在掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.5660481429999927,
+system,3,掛畫旁邊放一隻鯊魚,True,True,True,True,False,False,False,True,0,False,False,0.4670446290000109,
+system,3,把單椅放在掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.3628042060000007,
+system,3,掛畫旁邊來一張辦公椅,True,True,True,True,False,False,False,True,0,False,False,0.3611077729999961,
+system,3,把一桌四椅放在掛畫旁邊,True,False,,,,,,,,,,0.6987178309999872,no_verified_pose
+system,3,把白色床放在掛畫旁邊,False,False,,,,,,,,,,0.5938197689999942,no_verified_pose
+system,3,掛畫旁邊放木床,False,False,,,,,,,,,,0.5499732730000105,no_verified_pose
+system,3,把白色衣櫃放在掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.3627828950000112,
+system,3,木衣櫃放掛畫旁邊,True,True,True,True,False,False,False,True,0,False,False,0.5664433319999953,
+system,3,把狗放在書櫃上面,True,False,,,,,,,,,,0.3629657470000093,no_verified_pose
+system,3,書櫃上面放一隻鯊魚,True,True,True,True,False,False,False,True,0,False,False,1.078969643999997,
+system,3,把狗放到床底下,False,False,,,,,,,,,,6.762520652999985,no_verified_pose
+system,3,鯊魚藏在床底下,False,True,True,True,True,False,False,False,0,True,False,2.1545595660000108,
+system,3,把狗放到椅子底下,True,False,,,,,,,,,,4.1968585080000045,no_verified_pose
+system,3,把鯊魚塞到椅子底下,True,True,True,True,False,False,False,True,0,False,False,1.307778336999996,
+system,3,把狗放到床頭櫃底下,False,False,,,,,,,,,,0.7191987629999931,no_verified_pose
+system,3,床頭櫃底下放鯊魚,False,False,,,,,,,,,,0.412586157999991,no_verified_pose
+system,3,把單椅放到床上,True,True,True,True,True,False,False,False,0,True,False,0.41340150200002246,
+system,3,把辦公椅放到床上面,True,True,True,True,True,False,False,False,0,True,False,0.4114932560000161,
+system,3,把單椅放在書桌上,True,True,True,True,False,False,False,True,0,False,False,0.4623520290000015,
+system,3,辦公椅擺到書桌上面,True,True,True,True,True,False,False,False,17,False,False,0.7229143190000031,
+system,3,把單椅放到床頭櫃上面,True,True,True,True,False,False,False,True,0,False,False,0.26369531499998994,
+system,3,把單椅放到書桌底下,True,False,,,,,,,,,,4.457607306999998,no_verified_pose
+system,3,把辦公椅收到書桌底下,False,False,,,,,,,,,,2.0938378840000076,no_verified_pose
+system,3,把一桌四椅放到床上,True,False,,,,,,,,,,0.17015572500001871,no_verified_pose
+system,3,把白色床放到書櫃上面,False,False,,,,,,,,,,0.11676491700002226,no_verified_pose
+system,3,把木床塞到書桌底下,False,False,,,,,,,,,,1.3396466960000106,no_verified_pose
+system,3,把木衣櫃放到床底下,False,False,,,,,,,,,,3.1066330049999813,no_verified_pose
+unchecked,1,把一桌四椅放在牆邊,True,True,True,True,True,False,False,False,70,True,True,,
+unchecked,1,書櫃旁邊擺一組一桌四椅,True,True,True,False,True,False,False,False,57,True,True,,
+unchecked,1,把一桌四椅放在床頭櫃旁邊,True,True,True,True,True,False,False,False,141,True,True,,
+unchecked,1,椅子旁邊想放一桌四椅,True,True,True,True,True,False,False,False,3,True,False,,
+unchecked,1,把白色床放在床旁邊,False,True,True,False,True,False,False,False,510,True,True,,
+unchecked,1,書桌旁邊幫我放一張白色的床,False,True,True,True,True,False,False,False,79,False,True,,
+unchecked,1,把白色床放在書櫃旁邊,False,True,True,True,True,False,False,False,235,True,True,,
+unchecked,1,床頭櫃旁邊擺白色床,False,True,True,True,True,False,False,False,319,True,True,,
+unchecked,1,把白色床放在椅子旁邊,False,True,True,True,True,False,False,False,247,False,True,,
+unchecked,1,窗邊放一張木床,False,True,True,True,True,False,False,False,1022,False,True,,
+unchecked,1,把木床放在書櫃旁邊,False,True,True,False,True,False,False,False,428,True,True,,
+unchecked,1,我想把木床擺在床頭櫃旁邊,False,True,True,True,True,False,False,False,428,True,True,,
+unchecked,1,把木床放在椅子旁邊,False,True,True,True,True,False,False,False,428,False,True,,
+unchecked,1,椅子旁邊放個白色衣櫃,True,True,True,True,True,False,False,False,63,False,False,,
+unchecked,1,把狗放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,1,鯊魚躺在地毯上好了,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,1,把單椅放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,1,地毯上面擺一張辦公椅,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,1,把一桌四椅放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,1,地毯上放一張白色床,False,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,1,把木床放在地毯上面,False,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,1,把白色衣櫃放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,1,木衣櫃幫我擺到地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,1,把狗放在窗簾旁邊,True,True,True,True,True,False,False,False,0,False,True,,
+unchecked,1,窗簾旁邊放隻鯊魚,True,True,True,False,True,False,False,False,0,False,True,,
+unchecked,1,把單椅放在窗簾旁邊,True,True,True,False,True,False,False,False,95,False,True,,
+unchecked,1,我想在窗簾旁邊放辦公椅,True,True,True,False,True,False,False,False,147,False,True,,
+unchecked,1,把一桌四椅放在窗簾旁邊,False,True,True,True,True,False,False,False,187,False,True,,
+unchecked,1,把白色床放在窗簾旁邊,False,True,True,True,True,False,False,False,458,True,True,,
+unchecked,1,窗簾旁邊擺一張木床,False,True,True,True,True,False,False,False,1344,False,True,,
+unchecked,1,把白色衣櫃放在窗簾旁邊,True,True,True,True,True,False,False,False,402,False,True,,
+unchecked,1,窗簾旁邊加一個木衣櫃,True,True,True,True,True,False,False,False,2078,False,True,,
+unchecked,1,把狗放在掛畫旁邊,True,True,True,False,True,False,False,False,109,False,True,,
+unchecked,1,掛畫旁邊放一隻鯊魚,True,True,True,False,True,False,False,False,25,False,True,,
+unchecked,1,把單椅放在掛畫旁邊,True,True,True,True,True,False,False,False,5,False,True,,
+unchecked,1,掛畫旁邊來一張辦公椅,True,True,True,True,True,False,False,False,105,False,True,,
+unchecked,1,把一桌四椅放在掛畫旁邊,True,True,True,True,True,False,False,False,25,False,True,,
+unchecked,1,把白色床放在掛畫旁邊,False,True,True,True,True,False,False,False,184,False,True,,
+unchecked,1,掛畫旁邊放木床,False,True,True,True,True,False,False,False,518,False,True,,
+unchecked,1,把白色衣櫃放在掛畫旁邊,True,True,True,True,True,False,False,False,161,False,True,,
+unchecked,1,木衣櫃放掛畫旁邊,True,True,True,True,True,False,False,False,1162,False,True,,
+unchecked,1,把狗放在書櫃上面,True,True,True,True,False,True,False,False,0,False,False,,
+unchecked,1,書櫃上面放一隻鯊魚,True,True,True,True,False,True,False,False,0,False,False,,
+unchecked,1,把狗放到床底下,False,True,True,False,True,False,False,False,61,False,False,,
+unchecked,1,鯊魚藏在床底下,False,False,,,,,,,,,,,哈哈，把鯊魚藏在床底下？這招太聰明了！不過床底下空間有限，鯊魚 50×26×36 公分，確定放得下嗎？
+unchecked,1,把狗放到椅子底下,True,True,True,False,True,False,False,False,60,False,False,,
+unchecked,1,把鯊魚塞到椅子底下,True,True,True,False,True,False,False,False,10,False,False,,
+unchecked,1,把狗放到床頭櫃底下,False,True,True,False,True,False,False,False,10,True,True,,
+unchecked,1,床頭櫃底下放鯊魚,False,True,True,False,False,False,False,False,2,False,False,,
+unchecked,1,把單椅放到床上,True,True,True,True,False,True,False,False,0,False,False,,
+unchecked,1,把辦公椅放到床上面,True,True,True,True,True,False,False,False,18,False,False,,
+unchecked,1,把單椅放在書桌上,True,True,True,True,False,False,False,True,1,False,False,,
+unchecked,1,辦公椅擺到書桌上面,True,True,True,True,False,False,False,True,4,False,False,,
+unchecked,1,把單椅放到床頭櫃上面,True,True,True,True,False,False,False,True,0,False,False,,
+unchecked,1,把單椅放到書桌底下,True,True,True,True,True,False,False,False,29,False,False,,
+unchecked,1,把辦公椅收到書桌底下,False,True,True,False,False,False,False,False,4,False,False,,
+unchecked,1,把一桌四椅放到床上,True,True,True,True,True,False,False,False,13,False,True,,
+unchecked,1,把白色床放到書櫃上面,False,True,True,True,True,False,False,False,87,False,True,,
+unchecked,1,把木床塞到書桌底下,False,True,True,False,True,False,False,False,623,False,True,,
+unchecked,1,把木衣櫃放到床底下,False,True,True,False,True,False,False,False,351,False,False,,
+unchecked,2,把一桌四椅放在牆邊,True,True,True,True,True,False,False,False,144,True,True,,
+unchecked,2,書櫃旁邊擺一組一桌四椅,True,True,True,False,True,False,False,False,50,True,True,,
+unchecked,2,把一桌四椅放在床頭櫃旁邊,True,True,True,True,True,False,False,False,141,True,True,,
+unchecked,2,椅子旁邊想放一桌四椅,True,True,True,True,True,False,False,False,144,True,True,,
+unchecked,2,把白色床放在床旁邊,False,True,True,False,True,False,False,False,319,True,True,,
+unchecked,2,書桌旁邊幫我放一張白色的床,False,True,True,True,True,False,False,False,108,False,True,,
+unchecked,2,把白色床放在書櫃旁邊,False,True,True,False,True,False,False,False,258,True,True,,
+unchecked,2,床頭櫃旁邊擺白色床,False,True,True,True,True,False,False,False,376,True,True,,
+unchecked,2,把白色床放在椅子旁邊,False,True,True,True,True,False,False,False,450,False,False,,
+unchecked,2,窗邊放一張木床,False,True,True,True,True,False,False,False,1290,False,True,,
+unchecked,2,把木床放在書櫃旁邊,False,True,True,True,True,False,False,False,871,True,True,,
+unchecked,2,我想把木床擺在床頭櫃旁邊,False,True,True,True,True,False,False,False,511,True,True,,
+unchecked,2,把木床放在椅子旁邊,False,True,True,True,True,False,False,False,817,False,True,,
+unchecked,2,椅子旁邊放個白色衣櫃,True,True,True,True,True,False,False,False,53,False,False,,
+unchecked,2,把狗放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,2,鯊魚躺在地毯上好了,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,2,把單椅放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,2,地毯上面擺一張辦公椅,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,2,把一桌四椅放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,2,地毯上放一張白色床,False,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,2,把木床放在地毯上面,False,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,2,把白色衣櫃放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,2,木衣櫃幫我擺到地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,2,把狗放在窗簾旁邊,True,True,True,True,True,False,False,False,0,False,True,,
+unchecked,2,窗簾旁邊放隻鯊魚,True,True,True,False,True,False,False,False,0,False,True,,
+unchecked,2,把單椅放在窗簾旁邊,True,True,True,False,True,False,False,False,90,False,True,,
+unchecked,2,我想在窗簾旁邊放辦公椅,True,True,True,False,True,False,False,False,163,False,True,,
+unchecked,2,把一桌四椅放在窗簾旁邊,False,True,True,True,True,False,False,False,187,False,True,,
+unchecked,2,把白色床放在窗簾旁邊,False,True,True,True,True,False,False,False,458,True,True,,
+unchecked,2,窗簾旁邊擺一張木床,False,True,True,True,True,False,False,False,1138,False,True,,
+unchecked,2,把白色衣櫃放在窗簾旁邊,True,True,True,True,True,False,False,False,402,False,True,,
+unchecked,2,窗簾旁邊加一個木衣櫃,True,True,True,True,True,False,False,False,2102,False,True,,
+unchecked,2,把狗放在掛畫旁邊,True,True,True,True,True,False,False,False,55,False,True,,
+unchecked,2,掛畫旁邊放一隻鯊魚,True,True,True,True,True,False,False,False,12,False,True,,
+unchecked,2,把單椅放在掛畫旁邊,True,True,True,True,True,False,False,False,29,False,True,,
+unchecked,2,掛畫旁邊來一張辦公椅,True,True,True,True,True,False,False,False,127,False,True,,
+unchecked,2,把一桌四椅放在掛畫旁邊,True,True,True,True,True,False,False,False,24,False,True,,
+unchecked,2,把白色床放在掛畫旁邊,False,True,True,True,True,False,False,False,184,False,True,,
+unchecked,2,掛畫旁邊放木床,False,True,True,True,True,False,False,False,510,False,True,,
+unchecked,2,把白色衣櫃放在掛畫旁邊,True,True,True,True,True,False,False,False,161,False,True,,
+unchecked,2,木衣櫃放掛畫旁邊,True,True,True,True,True,False,False,False,1125,False,True,,
+unchecked,2,把狗放在書櫃上面,True,True,True,True,False,True,False,False,0,False,False,,
+unchecked,2,書櫃上面放一隻鯊魚,True,True,True,True,False,True,False,False,0,False,False,,
+unchecked,2,把狗放到床底下,False,True,True,True,True,False,False,False,0,True,False,,
+unchecked,2,鯊魚藏在床底下,False,True,True,True,True,True,False,False,0,True,False,,
+unchecked,2,把狗放到椅子底下,True,True,True,False,True,False,False,False,60,False,False,,
+unchecked,2,把鯊魚塞到椅子底下,True,True,True,False,True,False,False,False,10,False,False,,
+unchecked,2,把狗放到床頭櫃底下,False,True,True,False,True,False,False,False,37,False,True,,
+unchecked,2,床頭櫃底下放鯊魚,False,True,True,False,True,True,False,False,0,False,True,,
+unchecked,2,把單椅放到床上,True,True,True,True,False,False,False,True,0,False,False,,
+unchecked,2,把辦公椅放到床上面,True,True,True,True,True,False,False,False,18,False,False,,
+unchecked,2,把單椅放在書桌上,True,True,True,True,False,False,False,True,1,False,False,,
+unchecked,2,辦公椅擺到書桌上面,True,True,True,True,False,False,False,True,4,False,False,,
+unchecked,2,把單椅放到床頭櫃上面,True,True,True,True,False,False,False,True,0,False,False,,
+unchecked,2,把單椅放到書桌底下,True,True,True,True,True,False,False,False,29,False,False,,
+unchecked,2,把辦公椅收到書桌底下,False,True,True,False,True,False,False,False,95,False,False,,
+unchecked,2,把一桌四椅放到床上,True,True,True,True,True,False,False,False,13,False,True,,
+unchecked,2,把白色床放到書櫃上面,False,True,True,True,True,False,False,False,87,False,True,,
+unchecked,2,把木床塞到書桌底下,False,True,True,False,True,False,False,False,505,False,True,,
+unchecked,2,把木衣櫃放到床底下,False,True,True,False,True,False,False,False,351,False,False,,
+unchecked,3,把一桌四椅放在牆邊,True,True,True,True,True,False,False,False,10,True,True,,
+unchecked,3,書櫃旁邊擺一組一桌四椅,True,True,True,False,True,False,False,False,57,True,True,,
+unchecked,3,把一桌四椅放在床頭櫃旁邊,True,True,True,True,True,False,False,False,125,True,True,,
+unchecked,3,椅子旁邊想放一桌四椅,True,True,True,True,True,False,False,False,154,False,False,,
+unchecked,3,把白色床放在床旁邊,False,True,True,False,True,False,False,False,510,True,True,,
+unchecked,3,書桌旁邊幫我放一張白色的床,False,True,True,True,True,False,False,False,108,False,True,,
+unchecked,3,把白色床放在書櫃旁邊,False,True,True,True,True,False,False,False,235,True,True,,
+unchecked,3,床頭櫃旁邊擺白色床,False,True,True,True,True,False,False,False,299,True,True,,
+unchecked,3,把白色床放在椅子旁邊,False,True,True,True,True,False,False,False,124,False,True,,
+unchecked,3,窗邊放一張木床,False,True,True,True,True,False,False,False,1022,False,True,,
+unchecked,3,把木床放在書櫃旁邊,False,True,True,False,True,False,False,False,428,True,True,,
+unchecked,3,我想把木床擺在床頭櫃旁邊,False,True,True,True,True,False,False,False,511,True,True,,
+unchecked,3,把木床放在椅子旁邊,False,True,True,True,True,False,False,False,428,False,True,,
+unchecked,3,椅子旁邊放個白色衣櫃,True,True,True,True,True,False,False,False,278,False,True,,
+unchecked,3,把狗放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,3,鯊魚躺在地毯上好了,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,3,把單椅放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,3,地毯上面擺一張辦公椅,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,3,把一桌四椅放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,3,地毯上放一張白色床,False,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,3,把木床放在地毯上面,False,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,3,把白色衣櫃放在地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,3,木衣櫃幫我擺到地毯上,True,False,,,,,,,,,,,這裡有 2 個地毯，要放在哪一個的上面？
+unchecked,3,把狗放在窗簾旁邊,True,True,True,True,True,False,False,False,0,False,True,,
+unchecked,3,窗簾旁邊放隻鯊魚,True,True,True,False,True,False,False,False,0,False,True,,
+unchecked,3,把單椅放在窗簾旁邊,True,True,True,False,True,False,False,False,90,False,True,,
+unchecked,3,我想在窗簾旁邊放辦公椅,True,True,True,False,True,False,False,False,162,False,True,,
+unchecked,3,把一桌四椅放在窗簾旁邊,False,True,True,True,True,False,False,False,186,False,True,,
+unchecked,3,把白色床放在窗簾旁邊,False,True,True,True,True,False,False,False,458,True,True,,
+unchecked,3,窗簾旁邊擺一張木床,False,True,True,True,True,False,False,False,1138,False,True,,
+unchecked,3,把白色衣櫃放在窗簾旁邊,True,True,True,True,True,False,False,False,163,False,True,,
+unchecked,3,窗簾旁邊加一個木衣櫃,True,True,True,True,True,False,False,False,2078,False,True,,
+unchecked,3,把狗放在掛畫旁邊,True,True,True,True,True,False,False,False,33,False,True,,
+unchecked,3,掛畫旁邊放一隻鯊魚,True,True,True,True,True,False,False,False,2,False,True,,
+unchecked,3,把單椅放在掛畫旁邊,True,True,True,True,True,False,False,False,5,False,True,,
+unchecked,3,掛畫旁邊來一張辦公椅,True,True,True,True,True,False,False,False,110,False,True,,
+unchecked,3,把一桌四椅放在掛畫旁邊,True,True,True,True,True,False,False,False,62,False,True,,
+unchecked,3,把白色床放在掛畫旁邊,False,True,True,True,True,False,False,False,184,False,True,,
+unchecked,3,掛畫旁邊放木床,False,True,True,True,True,False,False,False,554,False,True,,
+unchecked,3,把白色衣櫃放在掛畫旁邊,True,True,True,True,True,False,False,False,170,False,True,,
+unchecked,3,木衣櫃放掛畫旁邊,True,True,True,True,True,False,False,False,1052,False,True,,
+unchecked,3,把狗放在書櫃上面,True,True,True,True,False,True,False,False,0,False,False,,
+unchecked,3,書櫃上面放一隻鯊魚,True,True,True,True,False,True,False,False,0,False,False,,
+unchecked,3,把狗放到床底下,False,True,True,True,True,True,False,False,0,True,False,,
+unchecked,3,鯊魚藏在床底下,False,True,True,True,True,True,False,False,0,True,False,,
+unchecked,3,把狗放到椅子底下,True,True,True,False,True,False,False,False,60,False,False,,
+unchecked,3,把鯊魚塞到椅子底下,True,True,True,False,True,False,False,False,10,False,False,,
+unchecked,3,把狗放到床頭櫃底下,False,True,True,False,True,False,False,False,0,True,True,,
+unchecked,3,床頭櫃底下放鯊魚,False,True,True,False,True,False,False,False,14,False,False,,
+unchecked,3,把單椅放到床上,True,True,True,True,False,False,False,True,0,False,False,,
+unchecked,3,把辦公椅放到床上面,True,True,True,True,True,False,False,False,18,False,False,,
+unchecked,3,把單椅放在書桌上,True,True,True,True,False,False,False,True,1,False,False,,
+unchecked,3,辦公椅擺到書桌上面,True,True,True,True,False,False,False,True,4,False,False,,
+unchecked,3,把單椅放到床頭櫃上面,True,True,True,True,False,False,False,True,0,False,False,,
+unchecked,3,把單椅放到書桌底下,True,True,True,True,True,False,False,False,29,False,False,,
+unchecked,3,把辦公椅收到書桌底下,False,True,True,False,True,False,False,False,95,False,False,,
+unchecked,3,把一桌四椅放到床上,True,True,True,True,True,False,False,False,13,False,True,,
+unchecked,3,把白色床放到書櫃上面,False,True,True,True,True,False,False,False,87,False,True,,
+unchecked,3,把木床塞到書桌底下,False,True,True,False,True,False,False,False,505,False,True,,
+unchecked,3,把木衣櫃放到床底下,False,True,True,False,True,False,False,False,351,False,False,,

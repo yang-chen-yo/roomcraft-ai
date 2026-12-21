@@ -11,6 +11,7 @@ Wraps Module C's live pipeline (module_c/pipeline/Integrate) for the web UI:
     POST   /assets                          add a custom asset PLY (Z-up or Y-up, meters)
     DELETE /assets/{name}
     POST   /rooms/{room}/placements         {instruction, action, existing, suggest, outputs, render} -> 202
+    POST   /rooms/{room}/renders            {objects} -> 202: Blender render of the room as the caller has it
     POST   /chat                            {messages, items, room, placed, names, targets} -> what a message means, and a reply
     GET    /placements/{id}                 job status and result
     DELETE /placements/{id}                 forget a job once its result is fetched
@@ -90,7 +91,7 @@ import numpy as np
 from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, UploadFile
 from fastapi.responses import FileResponse
 from plyfile import PlyData
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 from gpu_lock import gpu, gpu_busy
 
@@ -421,7 +422,23 @@ class PlacementRequest(BaseModel):
     render: bool = Field(False, description="Also render with Blender (needs Blender)")
 
 
-Short = Annotated[str, Field(max_length=200)]
+class RenderObject(BaseModel):
+    """A piece of furniture where the caller has it: an asset posed upright in scan coordinates."""
+
+    asset: str = Field(max_length=200)
+    base_center: tuple[float, float, float] = Field(description="Bottom center after the pose, meters")
+    yaw: float = Field(0, description="Rotation about +Z, degrees")
+    scale: tuple[float, float, float] = Field((1, 1, 1), description="Along the asset's own x, y, z, before the yaw")
+
+
+class RenderRequest(BaseModel):
+    """The room as the caller sees it, for Blender: every object goes in as it stands, unchecked."""
+
+    model_config = ConfigDict(extra="forbid")  # never mistaken for a PlacementRequest
+    objects: list[RenderObject] = Field(max_length=60)
+
+
+Short =Annotated[str, Field(max_length=200)]
 
 
 class ChatTurn(BaseModel):
@@ -447,7 +464,7 @@ class Job(BaseModel):
     status: Status
     created_at: float
     finished_at: float | None = None
-    request: PlacementRequest
+    request: PlacementRequest | RenderRequest
     error: str | None = None
     result: dict[str, Any] | None = None
     files: list[str] = []
@@ -586,12 +603,42 @@ def _place(job: Job) -> tuple[dict[str, Any], list[str]]:
     return result, files
 
 
+def _render_scene(job: Job) -> tuple[dict[str, Any], list[str]]:
+    """Blender's view of the room with the caller's furniture, each asset posed as given."""
+    room = ROOMS.get(job.room)
+    if room is None:
+        raise RuntimeError("the room was deleted before this render ran")
+    catalog = _asset_catalog()
+    scene = Scene(room.world, room.meta, room.objects, room.cloud)
+    for obj in job.request.objects:
+        if obj.asset not in catalog:
+            raise ValueError(f"unknown asset: {obj.asset}")
+        xyz, rgb, _ = vertices(catalog[obj.asset])
+        lo, hi = xyz.min(axis=0), xyz.max(axis=0)
+        base = np.array([(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, lo[2]])  # as in _asset_info
+        t = np.radians(obj.yaw)
+        rot = np.array([[np.cos(t), -np.sin(t), 0], [np.sin(t), np.cos(t), 0], [0, 0, 1]])
+        scene.add(((xyz - base) * np.asarray(obj.scale)) @ rot.T + np.asarray(obj.base_center), rgb)
+    job_dir = PLACEMENTS_DIR / job.id
+    case = job_dir / "run"
+    case.mkdir(parents=True, exist_ok=True)
+    start = time.time()
+    _renderer(room)(case, room.cache, scene)
+    images = sorted(p.relative_to(job_dir).as_posix() for p in (case / "04_blender").glob("*.png"))
+    if not images:
+        raise RuntimeError("Blender wrote no image")
+    files = sorted(p.relative_to(job_dir).as_posix() for p in (case / "04_blender").iterdir()
+                   if p.suffix in {".png", ".blend", ".log"})
+    return {"images": images, "objects": len(job.request.objects), "wall_seconds": time.time() - start}, files
+
+
 # --- Jobs -------------------------------------------------------------------------------------
 
 JOBS: dict[str, Job] = {}
 _scan_queue: queue.Queue[str] = queue.Queue()  # rooms for SpatialLM (GPU)
 _layout_queue: queue.Queue[str] = queue.Queue()  # rooms with a layout (CPU)
 _placement_queue: queue.Queue[str] = queue.Queue()
+_render_queue: queue.Queue[str] = queue.Queue()  # Blender takes minutes: never ahead of a placement
 
 
 def _job_path(job_id: str) -> Path:
@@ -690,6 +737,21 @@ def _run_placement(job_id: str) -> None:
     _save_job(job.model_copy(update={**done, "finished_at": time.time()}))
 
 
+def _run_render(job_id: str) -> None:
+    if job_id not in JOBS:  # deleted while queued
+        return
+    job = JOBS[job_id].model_copy(update={"status": "running"})
+    _save_job(job)
+    try:
+        result, files = _render_scene(job)
+        done = {"status": "succeeded", "result": result, "files": files}
+    except Exception as exc:  # noqa: BLE001 - reported to the client
+        traceback.print_exc()
+        done = {"status": "failed", "error": str(exc) or type(exc).__name__}
+    _touch(job.room)
+    _save_job(job.model_copy(update={**done, "finished_at": time.time()}))
+
+
 def _worker(jobs: queue.Queue[str], run: Callable[[str], None]) -> None:
     while True:
         item_id = jobs.get()
@@ -758,7 +820,8 @@ async def lifespan(_: FastAPI) -> AsyncIterator[None]:
         _started = True
         _startup()
         for name, args in (("scans", (_scan_queue, _run_room)), ("layouts", (_layout_queue, _run_room)),
-                           ("placements", (_placement_queue, _run_placement))):
+                           ("placements", (_placement_queue, _run_placement)),
+                           ("renders", (_render_queue, _run_render))):
             threading.Thread(target=_worker, args=args, name=f"module-c-{name}", daemon=True).start()
         threading.Thread(target=_janitor, name="module-c-janitor", daemon=True).start()
     yield
@@ -771,7 +834,8 @@ app = FastAPI(title="Module C service", version="0.2.0", lifespan=lifespan,
 @app.get("/health")
 def health() -> dict[str, Any]:
     info: dict[str, Any] = {"ok": True, "llm_backend": LLM_BACKEND, "keep_data": KEEP_DATA,
-                            "queued": sum(q.qsize() for q in (_scan_queue, _layout_queue, _placement_queue)),
+                            "queued": sum(q.qsize() for q in (_scan_queue, _layout_queue, _placement_queue,
+                                                                  _render_queue)),
                             "spatiallm": spatiallm_status(), "blender": blender_status(),
                             "examples": examples_status()}
     try:
@@ -981,6 +1045,27 @@ def create_placement(room_id: str, request: PlacementRequest) -> Job:
     _touch(room_id)
     _save_job(job)
     _placement_queue.put(job.id)
+    return job
+
+
+@app.post("/rooms/{room_id}/renders", status_code=202)
+def create_render(room_id: str, request: RenderRequest) -> Job:
+    """Polled, fetched and deleted like a placement: GET /placements/{id}, .../files/{path}."""
+    if room_id not in ROOMS:
+        status = RECORDS[room_id].status if room_id in RECORDS else None
+        raise HTTPException(409 if status else 404, f"room {room_id} is {status}" if status else "room not found")
+    if RECORDS[room_id].private and not KEEP_DATA:
+        raise HTTPException(409, "a render needs the room's colors, which aren't kept for uploaded rooms")
+    status = blender_status()
+    if not status["available"]:
+        raise HTTPException(503, f"Blender is unavailable: {status['reason']}")
+    unknown = sorted({o.asset for o in request.objects} - _asset_catalog().keys())
+    if unknown:
+        raise HTTPException(422, f"unknown assets: {', '.join(unknown)}")
+    job = Job(id=uuid.uuid4().hex, room=room_id, status="queued", created_at=time.time(), request=request)
+    _touch(room_id)
+    _save_job(job)
+    _render_queue.put(job.id)
     return job
 
 

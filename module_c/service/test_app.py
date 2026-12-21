@@ -199,3 +199,17 @@ def test_blender_render(client, llm):
     assert job["status"] == "succeeded", job["error"]
     assert job["result"]["render_error"] is None
     assert any(f.endswith("04_blender/3d_cutaway.png") for f in job["files"])
+
+
+def test_render_rejects_unknown_assets(client):
+    r = client.post("/rooms/demo/renders", json={"objects": [{"asset": "no_such_asset", "base_center": [0, 0, 0]}]})
+    assert r.status_code in (422, 503)  # 503 where Blender isn't installed
+
+
+@pytest.mark.skipif(not GPU, reason="set MODULE_C_TEST_GPU=1 with Blender installed")
+def test_render_scene(client):
+    r = client.post("/rooms/demo/renders", json={"objects": [{"asset": "dog", "base_center": [0, 0, 0], "yaw": 90}]})
+    assert r.status_code == 202, r.text
+    job = wait(client, f"/placements/{r.json()['id']}")
+    assert job["status"] == "succeeded", job["error"]
+    assert job["result"]["images"] == ["run/04_blender/3d_cutaway.png", "run/04_blender/top.png"]

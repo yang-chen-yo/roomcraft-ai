@@ -36,17 +36,20 @@ function SizeFields({
   onChange,
   hint,
   names = ["W", "H", "D"],
+  required,
 }: {
   label: string;
   value: Size;
   onChange: (s: Size) => void;
   hint?: ReactNode;
   names?: [string, string, string];
+  required?: boolean;
 }) {
   return (
     <div>
       <div className="mb-1 text-xs text-zinc-400">
         {label}
+        {required && <span className="text-rose-400"> *</span>}
         {hint && <span className="text-zinc-500"> · {hint}</span>}
       </div>
       <div className="grid grid-cols-3 gap-1.5">
@@ -58,10 +61,11 @@ function SizeFields({
   );
 }
 
-function Labeled({ label, children }: { label: string; children: ReactNode }) {
+function Labeled({ label, children, required }: { label: string; children: ReactNode; required?: boolean }) {
   return (
     <label className="block text-xs text-zinc-400">
       {label}
+      {required && <span className="text-rose-400"> *</span>}
       <div className="mt-1">{children}</div>
     </label>
   );
@@ -119,7 +123,7 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
   const file = photo?.file ?? null;
   const [name, setName] = useState("");
   const [type, setType] = useState("auto");
-  const [category, setCategory] = useState<ObjectCategory>("Decor");
+  const [category, setCategory] = useState<ObjectCategory | "">("");
   const [size, setSize] = useState<Size>(EMPTY);
   const [points, setPoints] = useState("");
   // Template
@@ -162,21 +166,39 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
   const chairM = meters(chairSize);
   const pointsN = points.trim() === "" ? undefined : Number(points);
   const pointsOk = pointsN === undefined || (Number.isInteger(pointsN) && pointsN >= 1000 && pointsN <= 500_000);
+  // A size is required: without one the model stays in normalized units and
+  // can't be placed in a room until it is calibrated. Multi needs the size of
+  // at least one class (a photo may hold only chairs).
   const sizesOk =
     method === "Template"
       ? !!sizeM && mattressM !== undefined
       : method === "SF3D"
-        ? sizeM !== undefined
-        : tableM !== undefined && chairM !== undefined;
-  const canSubmit = !!file && sizesOk && pointsOk && routeReady && !submitting && service !== "offline";
+        ? !!sizeM
+        : tableM !== undefined && chairM !== undefined && !!(tableM || chairM);
+  const nameOk = name.trim() !== "";
+  const categoryOk = method === "Template" || category !== "";
+  const canSubmit =
+    !!file && nameOk && categoryOk && sizesOk && pointsOk && routeReady && !submitting && service !== "offline";
+
+  // Why Generate is off, when it is something to fill in here (the other reasons are shown above).
+  const todo = !routeReady || service === "offline" ? null
+    : !file ? "Choose a photo first."
+    : !nameOk ? "Give it a name. The chat finds the object by this name."
+    : !categoryOk ? "Choose a category."
+    : !sizesOk ? (method === "Multi"
+      ? "Fill in the real size of the tables or the chairs (all three numbers), or both."
+      : "Fill in the real width, height and depth in cm.")
+    : !pointsOk ? "Points must be a whole number from 1,000 to 500,000."
+    : null;
 
   const onSubmit = async (e: FormEvent) => {
     e.preventDefault();
     if (!canSubmit || !file) return;
+    const chosen = category as ObjectCategory; // checked by categoryOk
     setSubmitting(true);
     setError(null);
     try {
-      const common = { image: file, name, points: pointsN };
+      const common = { image: file, name: name.trim(), points: pointsN };
       const item = await generate(
         method === "Template"
           ? {
@@ -194,8 +216,8 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
             ? {
                 ...common,
                 method: "sf3d",
-                category,
-                size: sizeM ?? null,
+                category: chosen,
+                size: sizeM!,
                 textureResolution: Number(texture),
                 foregroundRatio: Number(foreground),
                 remesh,
@@ -205,7 +227,7 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
             : {
                 ...common,
                 method: "multi",
-                category,
+                category: chosen,
                 tableSize: tableM,
                 chairSize: chairM,
                 confidence: Number(confidence),
@@ -215,6 +237,7 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
       onQueued(item.id);
       choosePhoto(null);
       setName("");
+      setSize(EMPTY);
     } catch (err) {
       setError(err instanceof Error ? err.message : String(err));
     } finally {
@@ -290,8 +313,15 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
       </label>
 
       <div className="grid grid-cols-2 gap-2">
-        <Labeled label="Name">
-          <input value={name} onChange={(e) => setName(e.target.value)} placeholder="optional" maxLength={80} className={fieldClass} />
+        <Labeled label="Name" required>
+          <input
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            placeholder="e.g. 小狗 / dog"
+            maxLength={80}
+            required
+            className={fieldClass}
+          />
         </Labeled>
         {method === "Template" ? (
           <Labeled label="Type">
@@ -311,8 +341,11 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
             </select>
           </Labeled>
         ) : (
-          <Labeled label="Category">
-            <select value={category} onChange={(e) => setCategory(e.target.value as ObjectCategory)} className={fieldClass}>
+          <Labeled label="Category" required>
+            <select value={category} onChange={(e) => setCategory(e.target.value as ObjectCategory)} required className={fieldClass}>
+              <option value="" disabled>
+                Choose…
+              </option>
               {OBJECT_CATEGORIES.map((c) => (
                 <option key={c} value={c}>
                   {c}
@@ -331,7 +364,7 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
             setSize(s);
             setClassification(null);
           }}
-          hint={method === "SF3D" ? "optional" : undefined}
+          required
           names={method === "Template" && type === "bed" ? ["W", "H", "L"] : undefined}
         />
       )}
@@ -358,8 +391,12 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
 
       {method === "Multi" && (
         <>
-          <SizeFields label="Table size (cm)" value={tableSize} onChange={setTableSize} hint="optional" />
-          <SizeFields label="Chair size (cm)" value={chairSize} onChange={setChairSize} hint="optional" />
+          <SizeFields label="Table size (cm)" value={tableSize} onChange={setTableSize} hint="if the photo has tables" />
+          <SizeFields label="Chair size (cm)" value={chairSize} onChange={setChairSize} hint="if the photo has chairs" />
+          <p className="text-[11px] leading-4 text-zinc-500">
+            At least one is required. A class left empty stays in normalized units and can&apos;t be placed until you
+            calibrate it.
+          </p>
         </>
       )}
 
@@ -420,6 +457,7 @@ export default function GenerateForm({ onClose, onQueued }: { onClose: () => voi
       </Advanced>
 
       {error && <p className="text-xs text-rose-400">{error}</p>}
+      {todo && <p className="text-xs text-amber-200">{todo}</p>}
 
       <button
         type="submit"

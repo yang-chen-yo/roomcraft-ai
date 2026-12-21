@@ -1,0 +1,48 @@
+run 1 placed 28 of 45
+run 2 placed 28 of 45
+run 3 placed 28 of 45
+放 白色的床放牆旁邊好了  2.8 next_to wall:0
+放 牆旁邊放電腦椅  1.7 next_to wall:0
+— 白色的床放書桌上面好了  0.3 no_verified_pose
+放 把木床放在牆旁邊  2.5 next_to wall:0
+放 我想在椅子旁邊放辦公椅  0.7 next_to 0
+放 可以把鯊魚放在牆旁邊嗎  3.9 next_to wall:0
+放 書桌旁邊放木頭衣櫃  1.5 next_to 6
+放 狗放椅子旁邊好了  0.7 next_to 0
+放 鯊魚放書桌上好了  0.6 on 6
+— 書桌下面放木床  0.3 no_verified_pose
+— 白色床放書桌旁邊好了  2.1 no_verified_pose
+— 我想在書桌旁邊放一桌四椅  2.2 no_verified_pose
+— 單椅放書桌下面好了  2.4 no_verified_pose
+放 書桌旁邊放單椅  0.7 next_to 6
+放 我想在書桌上放電腦椅  1.0 on 6
+放 白色衣櫃放牆旁邊好了  1.9 next_to wall:0
+放 單椅放椅子旁邊好了  0.6 next_to 0
+— 我想在書桌下面放白色的床  0.2 no_verified_pose
+放 把狗放在書桌底下  5.4 under 6
+放 可以把一桌四椅放在牆旁邊嗎  4.1 next_to wall:0
+放 椅子旁邊放木頭衣櫃  1.5 next_to 0
+— 幫我把辦公椅擺到書桌底下  1.8 no_verified_pose
+— 幫我把白衣櫃擺到書桌底下  0.8 no_verified_pose
+放 白色衣櫃放椅子旁邊好了  0.9 next_to 0
+放 我想在牆旁邊放單椅  1.5 next_to wall:0
+放 把木頭衣櫃放在牆旁邊  3.2 next_to wall:0
+— 把白色衣櫃放在書桌上  0.4 no_verified_pose
+— 幫我把一桌四椅擺到書桌底下  0.3 no_verified_pose
+— 我想在書桌上放一桌四椅  0.3 no_verified_pose
+放 把小狗放在書桌旁邊  0.7 next_to 6
+放 我想在書桌旁邊放木床  2.3 next_to 6
+— 可以把白色床放在椅子旁邊嗎  1.8 no_verified_pose
+放 幫我把單椅擺到書桌上面  0.6 on 6
+— 把一桌四椅放在椅子旁邊  1.8 no_verified_pose
+放 小狗放牆旁邊好了  2.3 next_to wall:0
+— 我想在書桌底下放木頭衣櫃  1.6 no_verified_pose
+放 幫我把白色衣櫃擺到書桌旁邊  0.9 next_to 6
+放 我想在書桌底下放鯊魚  1.0 under 6
+放 幫我把小狗擺到書桌上面  0.5 on 6
+放 把鯊魚放在書桌旁邊  1.0 next_to 6
+— 我想在椅子旁邊放木床  1.5 no_verified_pose
+放 把鯊魚放在椅子旁邊  1.0 next_to 0
+— 書桌上放木衣櫃  0.7 no_verified_pose
+放 把辦公椅放在書桌旁邊  0.7 next_to 6
+— 我想在書桌上放木床  0.3 no_verified_pose

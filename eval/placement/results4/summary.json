@@ -1,0 +1,531 @@
+{
+ "system": {
+  "usable": "47/80 = 59% [48, 69]",
+  "collision": "3/50 = 6% [2, 16]",
+  "unstable": "0/50 = 0% [0, 7]",
+  "wall": "0/50 = 0% [0, 7]",
+  "placed_impossible": 0,
+  "impossible": 20,
+  "usable_of_placed": "47/50",
+  "relation": {
+   "next_to": [
+    36,
+    43
+   ],
+   "under": [
+    3,
+    5
+   ],
+   "on": [
+    8,
+    32
+   ]
+  },
+  "furniture": {
+   "wood_wardrobe": [
+    6,
+    9
+   ],
+   "office_chair": [
+    9,
+    14
+   ],
+   "single_chair": [
+    9,
+    15
+   ],
+   "shark": [
+    11,
+    13
+   ],
+   "white_wardrobe": [
+    3,
+    10
+   ],
+   "dog": [
+    9,
+    13
+   ],
+   "table_set": [
+    0,
+    6
+   ]
+  },
+  "reference": {
+   "bed": [
+    9,
+    13
+   ],
+   "chair": [
+    7,
+    12
+   ],
+   "painting": [
+    3,
+    3
+   ],
+   "desk": [
+    8,
+    13
+   ],
+   "bookcase": [
+    3,
+    9
+   ],
+   "carpet_small": [
+    0,
+    4
+   ],
+   "window": [
+    3,
+    4
+   ],
+   "carpet_big": [
+    0,
+    5
+   ],
+   "curtain": [
+    4,
+    4
+   ],
+   "wall": [
+    3,
+    3
+   ],
+   "nightstand": [
+    7,
+    10
+   ]
+  },
+  "in_dev": {
+   "True": [
+    23,
+    26
+   ],
+   "False": [
+    24,
+    54
+   ]
+  },
+  "seen_before": {
+   "True": [
+    46,
+    59
+   ],
+   "False": [
+    1,
+    21
+   ]
+  }
+ },
+ "unchecked": {
+  "usable": "8/80 = 10% [5, 19]",
+  "collision": "79/90 = 88% [79, 93]",
+  "unstable": "5/90 = 6% [2, 12]",
+  "wall": "45/90 = 50% [40, 60]",
+  "placed_impossible": 19,
+  "impossible": 20,
+  "usable_of_placed": "8/90",
+  "relation": {
+   "next_to": [
+    2,
+    43
+   ],
+   "under": [
+    1,
+    5
+   ],
+   "on": [
+    5,
+    32
+   ]
+  },
+  "furniture": {
+   "wood_wardrobe": [
+    0,
+    9
+   ],
+   "office_chair": [
+    2,
+    14
+   ],
+   "single_chair": [
+    5,
+    15
+   ],
+   "shark": [
+    1,
+    13
+   ],
+   "white_wardrobe": [
+    0,
+    10
+   ],
+   "dog": [
+    0,
+    13
+   ],
+   "table_set": [
+    0,
+    6
+   ]
+  },
+  "reference": {
+   "bed": [
+    1,
+    13
+   ],
+   "chair": [
+    3,
+    12
+   ],
+   "painting": [
+    0,
+    3
+   ],
+   "desk": [
+    3,
+    13
+   ],
+   "bookcase": [
+    0,
+    9
+   ],
+   "carpet_small": [
+    0,
+    4
+   ],
+   "window": [
+    0,
+    4
+   ],
+   "carpet_big": [
+    0,
+    5
+   ],
+   "curtain": [
+    0,
+    4
+   ],
+   "wall": [
+    0,
+    3
+   ],
+   "nightstand": [
+    1,
+    10
+   ]
+  },
+  "in_dev": {
+   "True": [
+    0,
+    26
+   ],
+   "False": [
+    8,
+    54
+   ]
+  },
+  "seen_before": {
+   "True": [
+    7,
+    59
+   ],
+   "False": [
+    1,
+    21
+   ]
+  }
+ },
+ "understood": "90/100 = 90% [83, 94]",
+ "misunderstood": [
+  [
+   "我想在小地毯上放狗",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "大地毯上面放單椅",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "小地毯上放木床",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "幫我把鯊魚擺到小地毯上",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "把白色衣櫃放在小地毯上",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "我想在大地毯上面放鯊魚",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "可以把單椅放在小地毯上面嗎",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "我想在大地毯上面放小狗",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "白衣櫃放大地毯上面好了",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "可以把辦公椅放在大地毯上嗎",
+   null,
+   "這裡有 2 個地毯，要放在哪一個的上面？"
+  ]
+ ],
+ "failures": [
+  [
+   "幫我把電腦椅擺到床上面",
+   "office_chair",
+   "on",
+   "bed",
+   "collision"
+  ],
+  [
+   "小狗放書櫃上面好了",
+   "dog",
+   "on",
+   "bookcase",
+   "no spot"
+  ],
+  [
+   "我想在小地毯上放狗",
+   "dog",
+   "on",
+   "carpet_small",
+   "not placed: 這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "大地毯上面放單椅",
+   "single_chair",
+   "on",
+   "carpet_big",
+   "not placed: 這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "可以把辦公椅放在書櫃上面嗎",
+   "office_chair",
+   "on",
+   "bookcase",
+   "no spot"
+  ],
+  [
+   "書桌下面放單椅",
+   "single_chair",
+   "under",
+   "desk",
+   "no spot"
+  ],
+  [
+   "把一桌四椅放在椅子上",
+   "table_set",
+   "on",
+   "chair",
+   "no spot"
+  ],
+  [
+   "幫我把鯊魚擺到小地毯上",
+   "shark",
+   "on",
+   "carpet_small",
+   "not placed: 這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "把白色衣櫃放在床上面",
+   "white_wardrobe",
+   "on",
+   "bed",
+   "no spot"
+  ],
+  [
+   "把白色衣櫃放在小地毯上",
+   "white_wardrobe",
+   "on",
+   "carpet_small",
+   "not placed: 這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "小狗放椅子下面好了",
+   "dog",
+   "under",
+   "chair",
+   "no spot"
+  ],
+  [
+   "書櫃旁邊放白色衣櫃",
+   "white_wardrobe",
+   "next_to",
+   "bookcase",
+   "no spot"
+  ],
+  [
+   "椅子旁邊放一桌四椅",
+   "table_set",
+   "next_to",
+   "chair",
+   "no spot"
+  ],
+  [
+   "我想在大地毯上面放鯊魚",
+   "shark",
+   "on",
+   "carpet_big",
+   "not placed: 這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "幫我把一桌四椅擺到書桌旁邊",
+   "table_set",
+   "next_to",
+   "desk",
+   "no spot"
+  ],
+  [
+   "我想在書櫃旁邊放一桌四椅",
+   "table_set",
+   "next_to",
+   "bookcase",
+   "no spot"
+  ],
+  [
+   "把電腦椅放在床頭櫃上面",
+   "office_chair",
+   "on",
+   "nightstand",
+   "no spot"
+  ],
+  [
+   "可以把單椅放在小地毯上面嗎",
+   "single_chair",
+   "on",
+   "carpet_small",
+   "not placed: 這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "我想在大地毯上面放小狗",
+   "dog",
+   "on",
+   "carpet_big",
+   "not placed: 這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "把一桌四椅放在床頭櫃旁邊",
+   "table_set",
+   "next_to",
+   "nightstand",
+   "no spot"
+  ],
+  [
+   "椅子上放單椅",
+   "single_chair",
+   "on",
+   "chair",
+   "no spot"
+  ],
+  [
+   "我想在床旁邊放一桌四椅",
+   "table_set",
+   "next_to",
+   "bed",
+   "no spot"
+  ],
+  [
+   "白衣櫃放大地毯上面好了",
+   "white_wardrobe",
+   "on",
+   "carpet_big",
+   "not placed: 這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "把辦公椅放在書桌上面",
+   "office_chair",
+   "on",
+   "desk",
+   "collision"
+  ],
+  [
+   "可以把辦公椅放在大地毯上嗎",
+   "office_chair",
+   "on",
+   "carpet_big",
+   "not placed: 這裡有 2 個地毯，要放在哪一個的上面？"
+  ],
+  [
+   "幫我把木頭衣櫃擺到書櫃上",
+   "wood_wardrobe",
+   "on",
+   "bookcase",
+   "no spot"
+  ],
+  [
+   "幫我把木衣櫃擺到椅子上面",
+   "wood_wardrobe",
+   "on",
+   "chair",
+   "no spot"
+  ],
+  [
+   "幫我把白衣櫃擺到窗戶旁邊",
+   "white_wardrobe",
+   "next_to",
+   "window",
+   "no spot"
+  ],
+  [
+   "把白衣櫃放在書桌上面",
+   "white_wardrobe",
+   "on",
+   "desk",
+   "no spot"
+  ],
+  [
+   "木頭衣櫃放書桌上面好了",
+   "wood_wardrobe",
+   "on",
+   "desk",
+   "no spot"
+  ],
+  [
+   "床頭櫃上面放白色衣櫃",
+   "white_wardrobe",
+   "on",
+   "nightstand",
+   "no spot"
+  ],
+  [
+   "床上面放單椅",
+   "single_chair",
+   "on",
+   "bed",
+   "collision"
+  ],
+  [
+   "可以把單椅放在書櫃上面嗎",
+   "single_chair",
+   "on",
+   "bookcase",
+   "no spot"
+  ]
+ ],
+ "why": {
+  "collision": 3,
+  "no spot": 21,
+  "not understood/asked": 9
+ }
+}

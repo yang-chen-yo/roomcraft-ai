@@ -1,0 +1,10 @@
+all 79s usable 49 / 80 placed 52 collision 3 wall 0 support 0 place 52
+no_walls 160s usable 48 / 80 placed 52 collision 4 wall 1 support 0 place 52
+no_boxes 110s usable 49 / 80 placed 52 collision 3 wall 0 support 0 place 52
+no_points 63s usable 36 / 80 placed 57 collision 20 wall 0 support 0 place 56
+no_support 64s usable 42 / 80 placed 61 collision 0 wall 0 support 19 place 54
+only_walls 35s usable 14 / 80 placed 78 collision 54 wall 0 support 13 place 71
+only_boxes 50s usable 13 / 80 placed 78 collision 55 wall 35 support 13 place 71
+only_points 76s usable 15 / 80 placed 76 collision 43 wall 39 support 18 place 69
+only_support 126s usable 36 / 80 placed 71 collision 33 wall 10 support 1 place 69
+none 47s usable 9 / 80 placed 78 collision 59 wall 32 support 13 place 71

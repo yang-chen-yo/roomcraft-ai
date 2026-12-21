@@ -1,6 +1,6 @@
 # 來源與範圍
 
-- **SpatialLM** 整理自原始碼 commit `8913c44d84a450c53e9340b13317f8cf7144a738`。包含 layout 解析、辨識、原本點雲前處理與官方視覺化。封裝調整為在辨識時才載入並註冊 Transformers 模型，轉換可在 CPU 上單獨使用。保留 [授權原文](pipeline/SpatialLM/LICENSE.txt)。Built with Llama. [SpatialLM 專案](https://github.com/manycore-research/SpatialLM)
+- **SpatialLM** 整理自原始碼 commit `8913c44d84a450c53e9340b13317f8cf7144a738`。包含 layout 解析、辨識、原本點雲前處理與官方視覺化。封裝調整為在辨識時才載入並註冊 Transformers 模型，轉換可在 CPU 上單獨使用。另加 `repeats.py`：模型卡在重複輸出同一個框時提早停止、去除重複，並把房間切塊重新辨識桌子與椅子；未卡住的房間不會重新辨識。保留 [授權原文](pipeline/SpatialLM/LICENSE.txt)。Built with Llama. [SpatialLM 專案](https://github.com/manycore-research/SpatialLM)
 - **GALA** 整理自 commit `ab280a08ccffffe14f54e44132dc22d87873071e`。目前只保留 Blender 燈光、地板與場景型別（`scripts/blender_scene_setup.py`、`scripts/visualize_layout.py`、`config/`、`utils/scene_types.py`），供 live 渲染使用；PlacementValidator、Bullet、VHACD／XPBD 物理修正隨原始實驗重建一起移除（可從 git commit `0b47dd9` 取回）。保留 [LICENSE](pipeline/GALA/LICENSE) 與 [NOTICE](pipeline/GALA/NOTICE)。[GALA 專案](https://github.com/xccElephant/GALA)
 - **Integrate** 保留官方 layout 到場景座標、點雲裁切、中文語意解析、SpatialLM 快取、參照物選擇、姿態推論與迭代驗證、Poisson／Ball Pivoting 網格重建、渲染和 HTML／RRD 匯出所需程式，以及 llama.cpp 後端（`llm_llamacpp.py`）。
 - **模型** 首次安裝下載固定 revision。MiniCPM5-2B 為 `42433e90dad95123ab87729fd7011e7110629556`。SpatialLM1.1-Qwen-0.5B 為 `b3ae9ad7a8689bc130a242c7f922a8cc290c1b59`。[MiniCPM5 模型](https://huggingface.co/openbmb/MiniCPM5-2B) · [SpatialLM 模型](https://huggingface.co/manycore-research/SpatialLM1.1-Qwen-0.5B)

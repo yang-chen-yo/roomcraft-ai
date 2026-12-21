@@ -6,6 +6,7 @@ import { Section, Segmented, Slider, Toggle } from "@/components/ui/controls";
 import { useViewerStore, type BackgroundMode, type PointShape } from "@/store/viewer";
 import { useObjectStore } from "@/store/objects";
 import ExportSection from "./ExportSection";
+import RenderSection from "./RenderSection";
 import {
   DEFAULT_SCENE_ID,
   getScene,
@@ -45,6 +46,8 @@ export default function ScenePanel() {
   const jobs = useLocalRooms((s) => s.jobs);
   const loadRooms = useLocalRooms((s) => s.load);
 
+  const missing = useMissingScenes();
+
   useEffect(() => {
     void loadRooms();
   }, [loadRooms]);
@@ -70,7 +73,7 @@ export default function ScenePanel() {
               <LocalRoomRow room={r} active={r.id === sceneId} onChoose={() => choose(r.id)} />
             </li>
           ))}
-          {SCENES.map((s) => (
+          {SCENES.filter((s) => !missing.has(s.id) || s.id === sceneId).map((s) => (
             <li key={s.id}>
               <ScanButton scene={s} active={s.id === sceneId} onClick={() => choose(s.id)} />
             </li>
@@ -84,6 +87,7 @@ export default function ScenePanel() {
       </Section>
 
       <ExportSection />
+      <RenderSection />
 
       <Section title="Display">
         <Slider
@@ -149,6 +153,28 @@ export default function ScenePanel() {
       </Section>
     </div>
   );
+}
+
+/** Bundled scans whose file this server doesn't have (point clouds are kept out of git), to leave out of the list. */
+function useMissingScenes(): ReadonlySet<string> {
+  const [missing, setMissing] = useState<ReadonlySet<string>>(new Set());
+  useEffect(() => {
+    let live = true;
+    void Promise.all(
+      SCENES.map((s) =>
+        fetch(s.url, { method: "HEAD", cache: "no-store" }).then(
+          (res) => (res.status === 404 ? s.id : null),
+          () => null,
+        ),
+      ),
+    ).then((ids) => {
+      if (live) setMissing(new Set(ids.filter((id) => id !== null)));
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+  return missing;
 }
 
 function ScanButton({ scene, active, onClick }: { scene: SceneInfo; active: boolean; onClick: () => void }) {

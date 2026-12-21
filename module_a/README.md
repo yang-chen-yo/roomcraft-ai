@@ -50,13 +50,13 @@ scripts/dev.sh module-a web                      # 從 repo 根目錄啟動，:8
 3. 工作只存在記憶體，服務重啟即清空；沒有列出工作的 API，工作 id 為 128 位元亂數，只有送出影片的瀏覽器拿得到結果。
 4. 空間理解時，瀏覽器只把房間降到 SpatialLM 的格點解析度（2.5 公分，只含位置與顏色）傳給 Module C 辨識 layout，每個房間一次，layout 存回瀏覽器；之後每次擺放只送指令與已擺放家具的外框。Module C 只暫存這份副本，細節見 `module_c/README.md`。Module B 的合併匯出需要整個房間在伺服器上，因此不提供給使用者自己的房間。
 
-**資源**：工作依序在背景執行緒處理；VGGT 在第一個工作時載入，閒置 `MODULE_A_IDLE_SECONDS` 後釋放，讓出 GPU 給 Module B、C。VGGT 與融合兩個步驟使用 GPU 前會取得與 Module C 共用的鎖（`service/gpu_lock.py`，`GPU_LOCK_FILE`），其餘 CPU 步驟不佔用。顯示記憶體不足時自動以較少畫面重試一次。上傳以串流寫入磁碟。一支 54 秒的影片在 RTX 5060 Ti 上約 1 分 40 秒，主記憶體峰值約 6.5 GB。
+**資源**：工作依序在背景執行緒處理；VGGT 在工作開始時載入；佇列沒有下一個工作時立即釋放（`MODULE_A_IDLE_SECONDS`，預設 0），讓出 GPU 給 Module B、C。其他服務取得 GPU 鎖時只會卸載聊天模型，VGGT 若常駐會讓 SF3D 顯示記憶體不足；重新載入約 3 秒。VGGT 與融合兩個步驟使用 GPU 前會取得與 Module C 共用的鎖（`service/gpu_lock.py`，`GPU_LOCK_FILE`），其餘 CPU 步驟不佔用。顯示記憶體不足時自動以較少畫面重試一次。上傳以串流寫入磁碟。一支 54 秒的影片在 RTX 5060 Ti 上約 1 分 40 秒，主記憶體峰值約 6.5 GB。
 
 | 環境變數 | 預設 | 說明 |
 |---|---|---|
 | `MODULE_A_DATA_DIR` | `service/data` | 上傳、中間檔與待取回的結果（啟動時清空） |
 | `MODULE_A_FRAMES` | 60 | 給 VGGT 的畫面數 |
-| `MODULE_A_IDLE_SECONDS` | 300 | 閒置多久釋放 VGGT |
+| `MODULE_A_IDLE_SECONDS` | 0 | 閒置多久釋放 VGGT（0 = 工作結束且無排隊即釋放） |
 | `MODULE_A_RESULT_MINUTES` | 30 | 結果未被取回時保留多久 |
 | `MODULE_A_MAX_UPLOAD_MB` | 1024 | 影片大小上限 |
 | `MODULE_A_TOKEN` | — | 設定後需 `Authorization: Bearer <token>` |

@@ -1,0 +1,66 @@
+{
+ "system": [
+  {
+   "feasible": 36,
+   "placed": 19,
+   "usable": 16,
+   "understood": 19,
+   "collision": 3,
+   "bad_support": 0,
+   "impossible": 24,
+   "refused": 24
+  },
+  {
+   "feasible": 36,
+   "placed": 19,
+   "usable": 16,
+   "understood": 19,
+   "collision": 3,
+   "bad_support": 0,
+   "impossible": 24,
+   "refused": 23
+  },
+  {
+   "feasible": 36,
+   "placed": 19,
+   "usable": 16,
+   "understood": 19,
+   "collision": 3,
+   "bad_support": 0,
+   "impossible": 24,
+   "refused": 23
+  }
+ ],
+ "unchecked": [
+  {
+   "feasible": 36,
+   "placed": 29,
+   "usable": 3,
+   "understood": 21,
+   "collision": 23,
+   "bad_support": 3,
+   "impossible": 24,
+   "refused": 3
+  },
+  {
+   "feasible": 36,
+   "placed": 29,
+   "usable": 4,
+   "understood": 23,
+   "collision": 23,
+   "bad_support": 2,
+   "impossible": 24,
+   "refused": 2
+  },
+  {
+   "feasible": 36,
+   "placed": 29,
+   "usable": 4,
+   "understood": 23,
+   "collision": 23,
+   "bad_support": 2,
+   "impossible": 24,
+   "refused": 2
+  }
+ ]
+}

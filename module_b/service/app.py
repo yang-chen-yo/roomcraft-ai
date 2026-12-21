@@ -62,7 +62,7 @@ import threading
 import time
 import uuid
 from collections.abc import AsyncIterator
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, nullcontext
 from functools import lru_cache
 from pathlib import Path
 from typing import Annotated, Any, Literal
@@ -72,6 +72,8 @@ from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, UploadF
 from fastapi.responses import FileResponse
 from plyfile import PlyData
 from pydantic import BaseModel, Field
+
+from gpu_lock import gpu
 
 SERVICE_DIR = Path(__file__).resolve().parent
 MODULE_B_DIR = SERVICE_DIR.parent
@@ -284,13 +286,27 @@ def _rel(path: Path | str, root: Path) -> str:
     return Path(path).resolve().relative_to(root.resolve()).as_posix()
 
 
+def _give_up_first(pid: int) -> None:
+    """When the computer runs out of memory, Linux stops this job (and its children) before any service."""
+    try:
+        Path(f"/proc/{pid}/oom_score_adj").write_text("1000")
+    except OSError:  # not Linux, or already finished
+        pass
+
+
 def _run_logged(command: list[str], log: Path, timeout: float, env: dict[str, str] | None = None) -> None:
     """Run a Module B script, appending to the job log; raise with its last lines."""
     with log.open("a", encoding="utf-8") as stream:
         stream.write("\n$ " + " ".join(command) + "\n")
         stream.flush()
-        proc = subprocess.run(command, cwd=MODULE_B_DIR, stdout=stream, stderr=subprocess.STDOUT,
-                              timeout=timeout, check=False, env=env)
+        proc = subprocess.Popen(command, cwd=MODULE_B_DIR, stdout=stream, stderr=subprocess.STDOUT, env=env)
+        _give_up_first(proc.pid)
+        try:
+            proc.wait(timeout)
+        except BaseException:
+            proc.kill()
+            proc.wait()
+            raise
     if proc.returncode != 0:
         tail = log.read_text(encoding="utf-8", errors="replace").strip().splitlines()[-6:]
         raise RuntimeError("\n".join(tail) or f"exit code {proc.returncode}")
@@ -558,7 +574,9 @@ def _run(item_id: str) -> None:
     log.write_text("", encoding="utf-8")
     try:
         runner = {"parametric": _run_template, "sf3d": _run_sf3d, "multi": _run_multi}[item.method]
-        result = runner(item, item_dir, out, log)
+        # SF3D needs most of the GPU: wait for other services' jobs, and have the chat model unloaded.
+        with gpu() if item.method != "parametric" and DEVICE == "cuda" else nullcontext():
+            result = runner(item, item_dir, out, log)
         result["preview"] = _preview(item_dir, result["ply"], "preview_v0.png", log)
         _update(item_id, status="succeeded", finished_at=time.time(), **result)
     except subprocess.TimeoutExpired as exc:

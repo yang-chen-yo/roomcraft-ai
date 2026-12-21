@@ -9,7 +9,7 @@ The chat model (llama-server in router mode, CHAT_SERVER_URL) takes GPU memory w
 it must answer at once. Whoever gets the lock has it unloaded first; it loads again, within seconds,
 for the next message after the lock is free (module_c/service asks gpu_busy()).
 
-module_a/service and module_c/service carry identical copies, since each deploys on its own.
+module_a/service, module_b/service and module_c/service carry identical copies, since each deploys on its own.
 """
 
 from __future__ import annotations

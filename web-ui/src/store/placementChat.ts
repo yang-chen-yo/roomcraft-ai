@@ -153,7 +153,7 @@ function existingBoxes(offset: Vec3, except?: string) {
   return { boxes, ids };
 }
 
-async function errorText(res: Response): Promise<string> {
+export async function errorText(res: Response): Promise<string> {
   try {
     const body = await res.json();
     if (typeof body.detail === "string") return body.detail;
@@ -169,7 +169,7 @@ async function errorText(res: Response): Promise<string> {
  * have it (first use, expired, restarted), send it again, with the layout when
  * already known so that it isn't recognized twice.
  */
-async function ensurePlacementRoom(scene: SceneInfo, room: string, onProgress: (text: string) => void): Promise<RoomInfo> {
+export async function ensurePlacementRoom(scene: SceneInfo, room: string, onProgress: (text: string) => void): Promise<RoomInfo> {
   const { rooms, setLayout } = useLocalRooms.getState();
   const get = () => fetch(`${API}/rooms/${room}`, { cache: "no-store" });
   let res = await get();
@@ -215,7 +215,7 @@ async function ensurePlacementRoom(scene: SceneInfo, room: string, onProgress: (
 }
 
 /** Gives Module C one of the user's own pieces of furniture, unless it has it already. */
-async function ensureGeneratedAsset(it: CatalogItem, onProgress: (text: string) => void): Promise<void> {
+export async function ensureGeneratedAsset(it: CatalogItem, onProgress: (text: string) => void): Promise<void> {
   const res = await fetch(`${API}/assets`, { cache: "no-store" });
   if (!res.ok) throw new Error(await errorText(res));
   if (((await res.json()) as { name: string }[]).some((a) => a.name === it.placementAsset)) return;
